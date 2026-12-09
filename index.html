@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Cygan — Product Owner · Agile Health Check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f5f7fb;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; line-height: 1.6; }
+    header { background: #fff; border-bottom: 1px solid #e3e8f0; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
+    .logo { display: inline-block; padding: 4px 14px; border: 3px solid #2457d6; border-radius: 12px; color: #2457d6; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 500; line-height: 1.3; }
+    .author { color: #536177; font-size: 14px; font-weight: 600; }
+    main { max-width: 1024px; margin: 0 auto; padding: 56px 24px 72px; }
+    .eyebrow { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
+    .intro { max-width: 700px; margin: 0; color: #536177; }
+    .notice { margin: 24px 0 0; padding: 14px 18px; border: 1px solid #f5b5b5; border-radius: 10px; background: #fdecec; color: #9b1c1c; font-size: 14px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
+    nav a { padding: 7px 12px; border: 1px solid #e3e8f0; border-radius: 999px; background: #fff; color: #2457d6; font-size: 13px; font-weight: 600; text-decoration: none; }
+    nav a:hover { background: #eef3ff; }
+    a:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
+    section { margin-top: 20px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; scroll-margin-top: 16px; }
+    .section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h2 { margin: 4px 0 10px; font-size: 24px; letter-spacing: -.02em; }
+    section p { margin: 0 0 12px; color: #536177; }
+    .todo { margin: 12px 0 0; padding: 14px 16px; border: 1px dashed #b8c4da; border-radius: 10px; background: #f8faff; color: #536177; font-size: 14px; }
+    .todo strong { color: #172033; }
+    .todo ul { margin: 8px 0 0; padding-left: 20px; }
+    .tools { margin-top: 12px; color: #647187; font-size: 13px; }
+    .video { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; max-width: 640px; margin-top: 12px; border: 1px dashed #b8c4da; border-radius: 10px; background: #f8faff; color: #647187; font-size: 14px; }
+    .button { display: inline-block; margin-top: 8px; padding: 9px 15px; border-radius: 7px; background: #2457d6; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+    .button:hover { background: #1d49b5; }
+    footer { max-width: 1024px; margin: 0 auto; padding: 24px; border-top: 1px solid #e3e8f0; color: #647187; font-size: 13px; text-align: center; }
+    @media (max-width: 700px) {
+      main { padding: 40px 16px; }
+      section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <span class="logo">Agile Health Check</span>
+      <span class="author">Adam Cygan · Product Owner</span>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow">Case study · Product Owner</div>
+    <h1>Jak prowadzę produkt: Agile Health Check</h1>
+    <p class="intro">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje podjąłem jako Product Owner i jak wykorzystałem narzędzia AI w pracy nad produktem.</p>
+    <div class="notice"><strong>Wersja robocza.</strong> Sekcje oznaczone jako „Do uzupełnienia” wymagają jeszcze mojej treści.</div>
+
+    <nav aria-label="Sekcje strony">
+      <a href="#vision">Product Vision</a>
+      <a href="#odbiorcy">Odbiorcy i problem</a>
+      <a href="#backlog">Backlog i priorytety</a>
+      <a href="#prototyp">Prototyp</a>
+      <a href="#metryki">Metryki sukcesu</a>
+      <a href="#roadmapa">Roadmapa</a>
+      <a href="#ai">Narzędzia AI</a>
+      <a href="#audio">Podcast</a>
+    </nav>
+
+    <section id="vision">
+      <div class="section-number">1</div>
+      <h2>Product Vision</h2>
+      <p>Krótki film z wizją produktu: po co powstaje Agile Health Check i jaką zmianę ma przynieść zespołom.</p>
+      <div class="video">Tutaj pojawi się film (YouTube, Vimeo lub Loom)</div>
+      <p class="tools">Narzędzia AI: do uzupełnienia, np. Synthesia, HeyGen</p>
+    </section>
+
+    <section id="odbiorcy">
+      <div class="section-number">2</div>
+      <h2>Odbiorcy i problem</h2>
+      <p>Kto korzysta z ankiety i jaki problem rozwiązuje.</p>
+      <div class="todo"><strong>Do uzupełnienia:</strong>
+        <ul>
+          <li>problem do rozwiązania w jednym zdaniu,</li>
+          <li>2–3 persony (np. członek zespołu, Scrum Master, lider),</li>
+          <li>skąd wiem, że ten problem istnieje.</li>
+        </ul>
+      </div>
+      <p class="tools">Narzędzia AI: do uzupełnienia, np. ChatGPT, Gemini</p>
+    </section>
+
+    <section id="backlog">
+      <div class="section-number">3</div>
+      <h2>Backlog i priorytety</h2>
+      <p>Co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego.</p>
+      <div class="todo"><strong>Do uzupełnienia:</strong>
+        <ul>
+          <li>Product Goal,</li>
+          <li>uporządkowana lista kolejnych elementów backlogu z uzasadnieniem kolejności,</li>
+          <li>co świadomie wykluczyłem z pierwszej wersji.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="prototyp">
+      <div class="section-number">4</div>
+      <h2>Prototyp</h2>
+      <p>Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
+      <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener">Otwórz prototyp</a>
+      <p class="tools">Narzędzia AI: do uzupełnienia</p>
+    </section>
+
+    <section id="metryki">
+      <div class="section-number">5</div>
+      <h2>Metryki sukcesu</h2>
+      <p>Po czym poznam, że produkt działa.</p>
+      <div class="todo"><strong>Do uzupełnienia:</strong>
+        <ul>
+          <li>1–3 metryki wartości (np. odsetek ukończonych ankiet, liczba zespołów, które wybrały działanie po omówieniu),</li>
+          <li>jak i kiedy będę je sprawdzać.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="roadmapa">
+      <div class="section-number">6</div>
+      <h2>Roadmapa</h2>
+      <p>Kierunek rozwoju: od prototypu do narzędzia, które zbiera prawdziwe odpowiedzi.</p>
+      <div class="todo"><strong>Do uzupełnienia:</strong> kolejne kroki w formie krótkiej prezentacji lub osi czasu (np. zapis odpowiedzi, badanie dla zespołu, kolejne ankiety: Scrum i Kanban).</div>
+      <p class="tools">Narzędzia AI: do uzupełnienia, np. Gamma, Canva</p>
+    </section>
+
+    <section id="ai">
+      <div class="section-number">7</div>
+      <h2>Narzędzia AI użyte w pracy</h2>
+      <p>Przegląd narzędzi i tego, do czego ich użyłem, razem z moimi własnymi decyzjami. Podejście opieram na wskazówkach Scrum.org: <a href="https://www.scrum.org/resources/blog/setup-ai-powered-scrum-team-quick-start-guide" target="_blank" rel="noopener">Setup an AI-Powered Scrum Team (A Quick-Start Guide)</a>.</p>
+      <div class="todo"><strong>Do uzupełnienia:</strong> tabela „zadanie, narzędzie, co zrobiłem sam, co wygenerowało AI”.</div>
+    </section>
+
+    <section id="audio">
+      <div class="section-number">8</div>
+      <h2>Podcast / audio</h2>
+      <p>Krótkie podsumowanie produktu w formie audio.</p>
+      <div class="video">Tutaj pojawi się nagranie (np. wygenerowane w NotebookLM)</div>
+    </section>
+  </main>
+  <footer>Autor: Adam Cygan</footer>
+</body>
+</html>
