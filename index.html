@@ -3,10 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Adam Cygan — Product Owner · Agile Health Check</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&display=swap" rel="stylesheet">
+  <title>Adam Cygan — Product Manager · Agile Health Check</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     :root {
       color-scheme: light;
@@ -19,16 +17,24 @@
     body { margin: 0; line-height: 1.6; }
     header { background: #fff; border-bottom: 1px solid #e3e8f0; }
     .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
-    .logo { display: inline-block; padding: 4px 14px; border: 3px solid #2457d6; border-radius: 12px; color: #2457d6; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 500; line-height: 1.3; }
+    .portrait { display: block; width: 64px; height: 64px; padding: 4px; border: 3px solid #2457d6; border-radius: 50%; object-fit: contain; }
     .author { color: #536177; font-size: 14px; font-weight: 600; }
-    main { max-width: 1024px; margin: 0 auto; padding: 56px 24px 72px; }
+    .page-layout { display: flex; align-items: flex-start; gap: 32px; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    main { flex: 1; min-width: 0; max-width: 1024px; margin: 0 auto; padding: 56px 0 72px; }
     .eyebrow { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     h1 { margin: 8px 0 12px; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
     .intro { max-width: 700px; margin: 0; color: #536177; }
-    .notice { margin: 24px 0 0; padding: 14px 18px; border: 1px solid #f5b5b5; border-radius: 10px; background: #fdecec; color: #9b1c1c; font-size: 14px; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
-    nav a { padding: 7px 12px; border: 1px solid #e3e8f0; border-radius: 999px; background: #fff; color: #2457d6; font-size: 13px; font-weight: 600; text-decoration: none; }
-    nav a:hover { background: #eef3ff; }
+    .section-nav { position: sticky; top: 24px; flex: 0 0 200px; max-height: calc(100vh - 48px); margin-top: 56px; overflow-y: auto; }
+    .section-nav-title { margin: 0 0 12px; color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .section-nav ol { position: relative; display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+    .section-nav ol::before { content: ""; position: absolute; top: 18px; bottom: 18px; left: 15px; border-left: 1px solid #b8c4da; }
+    .section-nav a { position: relative; display: flex; align-items: center; gap: 10px; padding: 4px 2px; color: #536177; font-size: 13px; font-weight: 600; line-height: 1.3; text-decoration: none; }
+    .section-nav a:hover { color: #2457d6; }
+    .nav-number { display: grid; flex: 0 0 28px; width: 28px; height: 28px; place-items: center; border: 1px solid #b8c4da; border-radius: 50%; background: #fff; color: #2457d6; font-size: 12px; }
+    .section-nav a:hover .nav-number, .section-nav a:focus-visible .nav-number { border-color: #2457d6; background: #eef3ff; }
+    .mobile-nav { display: none; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
+    .mobile-nav a { padding: 7px 12px; border: 1px solid #e3e8f0; border-radius: 999px; background: #fff; color: #2457d6; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .mobile-nav a:hover { background: #eef3ff; }
     a:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     section { margin-top: 20px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; scroll-margin-top: 16px; }
     .section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
@@ -37,33 +43,110 @@
     .todo { margin: 12px 0 0; padding: 14px 16px; border: 1px dashed #b8c4da; border-radius: 10px; background: #f8faff; color: #536177; font-size: 14px; }
     .todo strong { color: #172033; }
     .todo ul { margin: 8px 0 0; padding-left: 20px; }
+    .personas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+    .persona { min-width: 0; padding: 16px; border: 1px solid #dfe5ef; border-radius: 8px; color: #4a5870; }
+    .persona img { display: block; width: min(100%, 150px); height: auto; margin: 0 auto 12px; }
+    .persona h3 { margin: 0 0 8px; color: #172033; font-size: 16px; line-height: 1.3; }
+    .persona p { margin: 0; font-size: 14px; }
+    .feedback { margin: 16px 0; }
+    .feedback blockquote { margin: 12px 0; color: #172033; font-size: 18px; font-style: italic; text-align: center; }
+    .feedback p + blockquote { margin-top: 16px; }
+    .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+    .metric-main { grid-column: 1 / -1; }
+    .backlog-list { display: grid; gap: 8px; margin: 16px 0; padding: 0; list-style: none; }
+    .backlog-item { border: 1px solid #dfe5ef; border-radius: 8px; }
+    .backlog-item summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; cursor: pointer; list-style: none; }
+    .backlog-item summary::-webkit-details-marker { display: none; }
+    .backlog-item summary::after { content: ""; flex: 0 0 7px; height: 7px; margin-right: 3px; border-right: 2px solid #2457d6; border-bottom: 2px solid #2457d6; transform: rotate(45deg); }
+    .backlog-item details[open] summary::after { transform: rotate(225deg); }
+    .backlog-item summary:focus-visible { outline: 2px solid #2457d6; outline-offset: -2px; border-radius: 8px; }
+    .backlog-status { display: block; color: #2457d6; font-size: 12px; font-weight: 700; }
+    .status-icon { width: 14px; height: 14px; vertical-align: -2px; }
+    .backlog-title { display: block; margin-top: 2px; color: #172033; font-size: 16px; line-height: 1.3; }
+    .backlog-item p { margin: 0; padding: 0 16px 16px; font-size: 14px; }
     .tools { margin-top: 12px; color: #647187; font-size: 13px; }
-    .video { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; max-width: 640px; margin-top: 12px; border: 1px dashed #b8c4da; border-radius: 10px; background: #f8faff; color: #647187; font-size: 14px; }
+    .product-video { display: block; width: 100%; max-width: 640px; aspect-ratio: 16 / 9; margin: 12px auto; border-radius: 10px; background: #172033; }
+    .podcast-audio { display: block; width: 100%; max-width: 640px; margin: 12px auto; }
+    .transcript { max-width: 640px; margin: 12px 0; color: #536177; font-size: 14px; }
+    .transcript summary { color: #2457d6; cursor: pointer; font-weight: 600; }
+    .transcript p:first-of-type { margin-top: 12px; }
+    .roadmap { margin: 16px 0; }
+    .roadmap-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 0; padding: 0; list-style: none; }
+    .roadmap-step { position: relative; min-width: 0; padding: 18px; border: 1px solid #dfe5ef; border-radius: 10px; background: #f8faff; }
+    .roadmap-step:first-child { border-color: #2457d6; background: #eef3ff; }
+    .roadmap-step:not(:last-child)::before { content: ""; position: absolute; top: 50%; right: -28px; width: 23px; border-top: 2px solid #9aaccb; }
+    .roadmap-step:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -28px; width: 7px; height: 7px; border-top: 2px solid #9aaccb; border-right: 2px solid #9aaccb; transform: translateY(-3px) rotate(45deg); }
+    .roadmap-step-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+    .roadmap-number { color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+    .roadmap-step:first-child .roadmap-number { color: #2457d6; }
+    .roadmap-step img { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; }
+    .roadmap-step h3 { margin: 0 0 8px; color: #2457d6; font-size: 16px; }
+    .roadmap-step p { margin: 0; font-size: 14px; }
+    .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
+    .ai-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; text-align: left; }
+    .ai-table th, .ai-table td { padding: 12px; border-bottom: 1px solid #dfe5ef; vertical-align: top; }
+    .ai-table thead { background: #f8faff; color: #172033; }
+    .ai-table tbody { color: #536177; }
+    .ai-table tbody tr:last-child th, .ai-table tbody tr:last-child td { border-bottom: 0; }
+    .ai-decisions { margin: 16px 0; }
+    .ai-decisions ul { display: grid; gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; }
+    .ai-decisions li { display: flex; align-items: center; gap: 12px; color: #536177; font-size: 14px; }
+    .ai-decisions img { flex: 0 0 48px; width: 48px; height: 48px; margin: 0; object-fit: contain; }
     .button { display: inline-block; margin-top: 8px; padding: 9px 15px; border-radius: 7px; background: #2457d6; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
     .button:hover { background: #1d49b5; }
+    .back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 1; display: grid; width: 44px; height: 44px; place-items: center; border-radius: 50%; background: #2457d6; color: #fff; box-shadow: 0 4px 12px #17203333; }
+    .back-to-top[hidden] { display: none; }
+    .back-to-top:hover { background: #1d49b5; }
+    .back-to-top svg { width: 20px; height: 20px; }
     footer { max-width: 1024px; margin: 0 auto; padding: 24px; border-top: 1px solid #e3e8f0; color: #647187; font-size: 13px; text-align: center; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (max-width: 900px) {
+      .page-layout { display: block; padding: 0 24px; }
+      .section-nav { display: none; }
+      .mobile-nav { display: flex; }
+    }
     @media (max-width: 700px) {
-      main { padding: 40px 16px; }
+      .page-layout { padding: 0 16px; }
+      main { padding: 40px 0; }
       section { padding: 20px; }
+      .personas { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: 1fr; }
+      .metric-main { grid-column: auto; }
+      .roadmap-list { grid-template-columns: 1fr; }
+      .roadmap-step:not(:last-child)::before { top: auto; right: auto; bottom: -28px; left: 50%; width: 0; height: 23px; border-top: 0; border-left: 2px solid #9aaccb; }
+      .roadmap-step:not(:last-child)::after { top: auto; right: auto; bottom: -28px; left: 50%; transform: translateX(-3px) rotate(135deg); }
     }
   </style>
 </head>
 <body>
-  <header>
+  <header id="top">
     <div class="header-inner">
-      <span class="logo">Agile Health Check</span>
-      <span class="author">Adam Cygan · Product Owner</span>
+      <img class="portrait" src="adam-cygan.png" alt="Adam Cygan" width="64" height="64">
+      <span class="author">Adam Cygan · Product Manager</span>
     </div>
   </header>
+  <div class="page-layout">
+  <nav class="section-nav" aria-label="Sekcje strony">
+    <p class="section-nav-title">W tym case study</p>
+    <ol>
+      <li><a href="#odbiorcy"><span class="nav-number" aria-hidden="true">1</span>Odbiorcy i problem</a></li>
+      <li><a href="#vision"><span class="nav-number" aria-hidden="true">2</span>Product Vision</a></li>
+      <li><a href="#backlog"><span class="nav-number" aria-hidden="true">3</span>Backlog i priorytety</a></li>
+      <li><a href="#prototyp"><span class="nav-number" aria-hidden="true">4</span>Prototyp</a></li>
+      <li><a href="#metryki"><span class="nav-number" aria-hidden="true">5</span>Metryki sukcesu</a></li>
+      <li><a href="#roadmapa"><span class="nav-number" aria-hidden="true">6</span>Roadmapa</a></li>
+      <li><a href="#ai"><span class="nav-number" aria-hidden="true">7</span>Narzędzia AI</a></li>
+      <li><a href="#audio"><span class="nav-number" aria-hidden="true">8</span>Podcast</a></li>
+    </ol>
+  </nav>
   <main>
-    <div class="eyebrow">Case study · Product Owner</div>
+    <div class="eyebrow">Case study · Product Manager</div>
     <h1>Jak prowadzę produkt: Agile Health Check</h1>
-    <p class="intro">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje podjąłem jako Product Owner i jak wykorzystałem narzędzia AI w pracy nad produktem.</p>
-    <div class="notice"><strong>Wersja robocza.</strong> Sekcje oznaczone jako „Do uzupełnienia” wymagają jeszcze mojej treści.</div>
+    <p class="intro">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
 
-    <nav aria-label="Sekcje strony">
-      <a href="#vision">Product Vision</a>
+    <nav class="mobile-nav" aria-label="Sekcje strony">
       <a href="#odbiorcy">Odbiorcy i problem</a>
+      <a href="#vision">Product Vision</a>
       <a href="#backlog">Backlog i priorytety</a>
       <a href="#prototyp">Prototyp</a>
       <a href="#metryki">Metryki sukcesu</a>
@@ -72,38 +155,85 @@
       <a href="#audio">Podcast</a>
     </nav>
 
-    <section id="vision">
+    <section id="odbiorcy">
       <div class="section-number">1</div>
-      <h2>Product Vision</h2>
-      <p>Krótki film z wizją produktu: po co powstaje Agile Health Check i jaką zmianę ma przynieść zespołom.</p>
-      <div class="video">Tutaj pojawi się film (YouTube, Vimeo lub Loom)</div>
-      <p class="tools">Narzędzia AI: do uzupełnienia, np. Synthesia, HeyGen</p>
+      <h2>Odbiorcy i problem</h2>
+      <p>Zespołom technologicznym może brakować wspólnego, uporządkowanego obrazu tego, jak osoby w różnych rolach postrzegają współpracę i sposób pracy. To utrudnia rozmowę o tym, co działa dobrze, a co warto usprawnić.</p>
+      <p>W organizacjach nie zawsze istnieje badanie, które w uporządkowany sposób zbiera perspektywy osób z różnych zespołów. Szukałem jednego wspólnego narzędzia, które pozwoliłoby zebrać te informacje od wszystkich zespołów jednocześnie. Taki obraz może pomóc zarówno w rozmowie wewnątrz zespołów, jak i w określeniu tematów do dyskusji na poziomie całej organizacji.</p>
+      <p>W organizacjach przechodzących transformację Agile takie narzędzie może wspierać odkrywanie problemów i potrzeb oraz pomagać w uzgadnianiu kierunku usprawnień ponad zespołami.</p>
+      <p>Obserwując retrospektywy i wynikające z nich działania wielu zespołów w dużej organizacji, zauważyłem, że każdy zespół pracuje w innym kontekście — nad różnymi produktami i w różnych technologiach. Brakowało natomiast wspólnego sposobu spojrzenia na proces ponad zespołami. To utrudniało zebranie ich perspektyw w jeden obraz i wskazanie wspólnych tematów do rozmowy.</p>
+      <p><strong>Proto-persony:</strong> zainteresowanie menedżera wynika z mojej obserwacji; opisane potrzeby są założeniami do sprawdzenia.</p>
+      <div class="personas">
+        <article class="persona">
+          <img src="persona-zespol.jpg" alt="" width="300" height="324">
+          <h3>Członek zespołu</h3>
+          <p>Chce przekazać swoją perspektywę i porozmawiać o tym, co działa, a co utrudnia pracę.</p>
+        </article>
+        <article class="persona">
+          <img src="persona-scrum-master.jpg" alt="" width="300" height="324">
+          <h3>Osoba wspierająca zespół</h3>
+          <p>Np. Scrum Master lub Agile Coach; chce pomóc w omówieniu perspektyw i wybraniu usprawnień. Product Owner również może inicjować taką rozmowę, zależnie od kontekstu.</p>
+        </article>
+        <article class="persona">
+          <img src="persona-manager.jpg" alt="" width="300" height="324">
+          <h3>Menedżer średniego szczebla</h3>
+          <p>Chce zrozumieć perspektywy wielu zespołów i znaleźć tematy do rozmowy ponad nimi, bez sprowadzania wyników do rankingu zespołów.</p>
+        </article>
+      </div>
+      <p class="tools">Narzędzie AI: GitHub Copilot — wsparcie przy opisie odbiorców i proto-person.</p>
     </section>
 
-    <section id="odbiorcy">
+    <section id="vision">
       <div class="section-number">2</div>
-      <h2>Odbiorcy i problem</h2>
-      <p>Kto korzysta z ankiety i jaki problem rozwiązuje.</p>
-      <div class="todo"><strong>Do uzupełnienia:</strong>
-        <ul>
-          <li>problem do rozwiązania w jednym zdaniu,</li>
-          <li>2–3 persony (np. członek zespołu, Scrum Master, lider),</li>
-          <li>skąd wiem, że ten problem istnieje.</li>
-        </ul>
-      </div>
-      <p class="tools">Narzędzia AI: do uzupełnienia, np. ChatGPT, Gemini</p>
+      <h2>Product Vision</h2>
+      <p>Agile Health Check ma pomagać zespołom i organizacjom lepiej rozumieć, jak sposób pracy wspiera współpracę oraz dostarczanie wartości. Zbierając perspektywy osób z różnych zespołów, ma tworzyć wspólny punkt wyjścia do rozmowy — zarówno w zespołach, jak i na poziomie organizacji. Wizją jest wspieranie świadomych decyzji o usprawnieniach z uwzględnieniem różnego kontekstu zespołów.</p>
+      <p>Warianty pytań mogą być dopasowane do podejścia zespołu, np. Scrum, Kanban lub Lean. Wyniki pokazują perspektywy uczestników, nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
+      <p>Film przedstawia wizję produktu. Obecny prototyp nie zbiera ani nie zapisuje prawdziwych odpowiedzi.</p>
+      <video class="product-video" controls preload="metadata" aria-label="Agile Health Check — wprowadzenie do wizji produktu">
+        <source src="Agile Health Check — wprowadzenie_720p_caption.mp4" type="video/mp4">
+        Twoja przeglądarka nie obsługuje odtwarzania filmu. <a href="Agile Health Check — wprowadzenie_720p_caption.mp4">Pobierz film</a>.
+      </video>
+      <details class="transcript">
+        <summary>Transkrypcja filmu</summary>
+        <p>W organizacji zespoły pracują nad różnymi produktami i w różnych technologiach. Łatwo wtedy stracić wspólny obraz tego, co działa dobrze, a co wymaga uwagi.</p>
+        <p>Dlatego rozwijam Agile Health Check — narzędzie, które pomaga zbierać perspektywy zespołów i rozpoczynać rozmowę o usprawnieniach. Nie tylko wewnątrz zespołów, ale też między nimi a menedżerami.</p>
+        <p>Moim celem jest wspierać lepsze zrozumienie, współpracę i świadome decyzje. Wyniki nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
+        <p>Obecna wersja to prototyp ankiety Lean z fikcyjnym podsumowaniem. To pierwszy krok w kierunku narzędzia dla różnych sposobów pracy.</p>
+      </details>
+      <p class="tools">Film z rysunkowym awatarem przygotowany przy użyciu HeyGen i AI.</p>
     </section>
 
     <section id="backlog">
       <div class="section-number">3</div>
       <h2>Backlog i priorytety</h2>
       <p>Co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego.</p>
-      <div class="todo"><strong>Do uzupełnienia:</strong>
-        <ul>
-          <li>Product Goal,</li>
-          <li>uporządkowana lista kolejnych elementów backlogu z uzasadnieniem kolejności,</li>
-          <li>co świadomie wykluczyłem z pierwszej wersji.</li>
-        </ul>
+      <p><strong>Product Goal:</strong> Umożliwić organizacji zebranie perspektyw wielu zespołów w jednym badaniu i wykorzystanie wyników do rozmowy o obszarach wymagających usprawnienia — zarówno w zespołach, jak i na poziomie organizacji. Wspierać dialog i zbliżenie menedżerów do zespołów.</p>
+      <p>To cel przyszłego produktu — obecny prototyp nie zapisuje prawdziwych odpowiedzi.</p>
+      <ol class="backlog-list">
+        <li class="backlog-item">
+          <details>
+            <summary><span class="backlog-heading"><span class="backlog-status">1 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l3 3 7-7"/></svg> Done</span><strong class="backlog-title">Prototyp ankiety Lean</strong></span></summary>
+            <p>Przykładowa ankieta i fikcyjne podsumowanie pokazują, jak narzędzie może pomóc zespołom i menedżerom rozpocząć rozmowę o usprawnieniach.</p>
+          </details>
+        </li>
+        <li class="backlog-item">
+          <details>
+            <summary><span class="backlog-heading"><span class="backlog-status">2 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg> Planned</span><strong class="backlog-title">Rozmowy z potencjalnymi użytkownikami</strong></span></summary>
+            <p>Pokazać prototyp osobom z różnych perspektyw, np. członkowi zespołu, Scrum Masterowi i menedżerowi. Sprawdzić, czy rozumieją cel badania, czy podsumowanie pomaga rozpocząć rozmowę oraz czego potrzebują, aby zaufać wynikom i ich używać.</p>
+          </details>
+        </li>
+        <li class="backlog-item">
+          <details>
+            <summary><span class="backlog-heading"><span class="backlog-status">3 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 5.5a2.5 2.5 0 1 1 4.4 1.6C8.7 8.3 8 8.4 8 10"/><path d="M8 13h.01"/></svg> To decide</span><strong class="backlog-title">Wybór kolejnych priorytetów</strong></span></summary>
+            <p>Na podstawie wniosków zdecydować, co rozwijać dalej — np. pytania, prezentację wyników lub możliwość zbierania prawdziwych odpowiedzi.</p>
+          </details>
+        </li>
+      </ol>
+      <div class="backlog-item">
+        <details>
+          <summary><span class="backlog-heading"><strong class="backlog-title">Poza zakresem obecnego prototypu</strong></span></summary>
+          <p>Zbieranie i zapisywanie prawdziwych odpowiedzi, wyniki na poziomie organizacji oraz dostępne ankiety w wariantach Scrum i Kanban. Obecne podsumowanie wykorzystuje dane fikcyjne.</p>
+        </details>
       </div>
     </section>
 
@@ -111,44 +241,134 @@
       <div class="section-number">4</div>
       <h2>Prototyp</h2>
       <p>Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
+      <p>Przy opracowaniu pytań korzystałem ze wsparcia asystenta AI. W pracy nad badaniem dla konkretnej organizacji dodatkowo skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
       <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener">Otwórz prototyp</a>
-      <p class="tools">Narzędzia AI: do uzupełnienia</p>
+      <div class="persona feedback">
+        <h3>Opinie o prototypie</h3>
+        <blockquote>„Zbieranie danych dotyczacych personelu oraz procesu”</blockquote>
+        <p>Menedżer zwrócił uwagę na wartość możliwości zebrania opinii od pracowników niezależnie od formy zatrudnienia i dostępu do badań organizacyjnych.</p>
+        <blockquote>„Wystawmy laurkę naszej zwinności”</blockquote>
+        <p>Developer chciał sprawdzić, co działa dobrze.</p>
+      </div>
+      <p class="tools">Narzędzia AI: asystent AI przy opracowaniu pytań.</p>
     </section>
 
     <section id="metryki">
       <div class="section-number">5</div>
       <h2>Metryki sukcesu</h2>
       <p>Po czym poznam, że produkt działa.</p>
-      <div class="todo"><strong>Do uzupełnienia:</strong>
-        <ul>
-          <li>1–3 metryki wartości (np. odsetek ukończonych ankiet, liczba zespołów, które wybrały działanie po omówieniu),</li>
-          <li>jak i kiedy będę je sprawdzać.</li>
-        </ul>
+      <div class="metrics-grid">
+        <div class="persona metric-main">
+          <h3>Proponowana główna metryka</h3>
+          <p>Odsetek zespołów, które po badaniu omówiły wyniki wspólnie z menedżerem i wybrały obszar do usprawnienia.</p>
+        </div>
+        <div class="persona">
+          <h3>Jak i kiedy?</h3>
+          <p>Po czterech tygodniach od badania zapytać osobę prowadzącą rozmowę w każdym zespole uczestniczącym w pilotażu, czy zespół omówił wyniki z menedżerem i wybrał obszar do usprawnienia.</p>
+        </div>
+        <div class="persona">
+          <h3>Jak obliczyć?</h3>
+          <p>Liczba zespołów, które odpowiedziały „tak” na oba pytania, podzielona przez liczbę wszystkich zespołów uczestniczących w pilotażu. Brak odpowiedzi pokażę osobno, nie jako „nie”; rzeczywisty odsetek może być wyższy. Próg sukcesu pozostaje do ustalenia.</p>
+        </div>
       </div>
+      <p>To propozycja do sprawdzenia w przyszłym pilotażu, nie wynik obecnego prototypu. Metryka pokazuje podjęcie rozmowy i decyzji, ale sama w sobie nie dowodzi poprawy współpracy.</p>
+      <h3>Proponowane metryki uzupełniające</h3>
+      <div class="metrics-grid">
+        <div class="persona">
+          <h3>Eksperymenty usprawniające</h3>
+          <p>Ile zespołów rozpoczęło mały eksperyment dotyczący wybranego obszaru.</p>
+        </div>
+        <div class="persona">
+          <h3>Powrót do wniosków</h3>
+          <p>Ile zespołów po ustalonym czasie omówiło, czego nauczyły się z eksperymentu i co zrobią dalej.</p>
+        </div>
+        <div class="persona">
+          <h3>Użyteczność rozmowy</h3>
+          <p>Jak uczestnicy oceniają przydatność rozmowy o wynikach i co warto w niej zmienić.</p>
+        </div>
+      </div>
+      <p>Te propozycje mają wspierać uczenie się i usprawnianie, a nie ranking zespołów. Sposób i termin pomiaru pozostają do ustalenia.</p>
     </section>
 
     <section id="roadmapa">
       <div class="section-number">6</div>
       <h2>Roadmapa</h2>
       <p>Kierunek rozwoju: od prototypu do narzędzia, które zbiera prawdziwe odpowiedzi.</p>
-      <div class="todo"><strong>Do uzupełnienia:</strong> kolejne kroki w formie krótkiej prezentacji lub osi czasu (np. zapis odpowiedzi, badanie dla zespołu, kolejne ankiety: Scrum i Kanban).</div>
-      <p class="tools">Narzędzia AI: do uzupełnienia, np. Gamma, Canva</p>
+      <div class="roadmap">
+        <ol class="roadmap-list">
+          <li class="roadmap-step">
+            <div class="roadmap-step-header"><span class="roadmap-number">01</span><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"></div>
+            <h3>Teraz</h3>
+            <p>Pokazać prototyp potencjalnym użytkownikom i zebrać opinie.</p>
+          </li>
+          <li class="roadmap-step">
+            <div class="roadmap-step-header"><span class="roadmap-number">02</span><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"></div>
+            <h3>Następnie</h3>
+            <p>Na podstawie wniosków przygotować pilotaż z prawdziwymi odpowiedziami, uwzględniając prywatność uczestników.</p>
+          </li>
+          <li class="roadmap-step">
+            <div class="roadmap-step-header"><span class="roadmap-number">03</span><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"></div>
+            <h3>Później</h3>
+            <p>Rozważyć rozwój wyników dla organizacji oraz wariantów Scrum i Kanban.</p>
+          </li>
+        </ol>
+      </div>
+      <p>Kolejność dalszych prac może się zmienić po rozmowach z użytkownikami.</p>
     </section>
 
     <section id="ai">
       <div class="section-number">7</div>
       <h2>Narzędzia AI użyte w pracy</h2>
-      <p>Przegląd narzędzi i tego, do czego ich użyłem, razem z moimi własnymi decyzjami. Podejście opieram na wskazówkach Scrum.org: <a href="https://www.scrum.org/resources/blog/setup-ai-powered-scrum-team-quick-start-guide" target="_blank" rel="noopener">Setup an AI-Powered Scrum Team (A Quick-Start Guide)</a>.</p>
-      <div class="todo"><strong>Do uzupełnienia:</strong> tabela „zadanie, narzędzie, co zrobiłem sam, co wygenerowało AI”.</div>
+      <p>Przegląd narzędzi i tego, do czego ich użyłem, razem z moimi własnymi decyzjami.</p>
+      <div class="table-wrap">
+        <table class="ai-table">
+          <thead>
+            <tr><th scope="col">Zadanie</th><th scope="col">Narzędzie</th><th scope="col">Wsparcie AI</th><th scope="col">Moja rola</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pytania ankiety</th><td>GitHub Copilot</td><td>Pomagał opracować propozycje pytań.</td><td>Wskazałem kierunek i zatwierdzałem treść.</td></tr>
+            <tr><th scope="row">Proto-persony</th><td>GitHub Copilot</td><td>Pomagał opisać propozycje odbiorców i ich potrzeb.</td><td>Wskazałem role i podzieliłem się obserwacjami, a następnie zatwierdziłem treść.</td></tr>
+            <tr><th scope="row">Ilustracje</th><td>Generator obrazów AI</td><td>Przygotował rysunki.</td><td>Wybrałem kierunek i poprawki.</td></tr>
+            <tr><th scope="row">Film</th><td>HeyGen</td><td>Wygenerował film z awatarem.</td><td>Zatwierdziłem scenariusz i wybrałem ustawienia.</td></tr>
+            <tr><th scope="row">Podcast</th><td>NotebookLM</td><td>Wygenerował podsumowanie audio na podstawie materiałów o produkcie.</td><td>Przygotowałem materiały i wskazałem, na czym ma się skupić nagranie.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="persona ai-decisions">
+        <h3>Moje decyzje produktowe</h3>
+        <ul>
+          <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong>Kierunek produktu:</strong> uwzględniłem potrzeby zespołów i menedżerów oraz rozmowę ponad zespołami.</span></li>
+          <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong>Zakres pierwszej wersji:</strong> wybrałem prototyp Lean z fikcyjnym podsumowaniem, bez zbierania prawdziwych odpowiedzi.</span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong>Zachęcenie do udziału:</strong> na podstawie opinii menedżera zadbałem o komunikację z menedżerem wyższego szczebla, aby wzmocnić przekaz zachęcający do udziału w ankiecie.</span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong>Dalsze decyzje:</strong> przed rozbudową produktu planuję sprawdzić prototyp z potencjalnymi użytkownikami.</span></li>
+        </ul>
+      </div>
+      <p>Wsparcie AI nie zastępuje konsultacji z prawdziwymi użytkownikami.</p>
     </section>
 
     <section id="audio">
       <div class="section-number">8</div>
       <h2>Podcast / audio</h2>
       <p>Krótkie podsumowanie produktu w formie audio.</p>
-      <div class="video">Tutaj pojawi się nagranie (np. wygenerowane w NotebookLM)</div>
+      <audio class="podcast-audio" controls preload="metadata" aria-label="Podcast o Agile Health Check">
+        <source src="Prototyp_Agile_Health_Check_bez_kodu.m4a" type="audio/mp4">
+        Twoja przeglądarka nie obsługuje odtwarzania audio. <a href="Prototyp_Agile_Health_Check_bez_kodu.m4a">Pobierz podcast</a>.
+      </audio>
+      <p class="tools">Podcast wygenerowany przy użyciu NotebookLM na podstawie materiałów o produkcie.</p>
     </section>
   </main>
+  </div>
   <footer>Autor: Adam Cygan</footer>
+  <a class="back-to-top" href="#top" aria-label="Wróć na górę strony" title="Wróć na górę strony" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+  <script>
+    const backToTop = document.querySelector('.back-to-top');
+    function updateBackToTop() {
+      backToTop.hidden = window.scrollY < 200;
+    }
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+  </script>
 </body>
 </html>
