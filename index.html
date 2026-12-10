@@ -30,7 +30,7 @@
     .intro { max-width: 700px; margin: 0; color: #536177; }
     .about-me { margin-top: 18px; }
     .phase-heading { margin: 32px 0 0; padding-top: 14px; border-top: 1px solid #dfe5ef; }
-    .phase-heading h2 { margin: 0; color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .phase-heading h2 { margin: 0; color: #2457d6; font-size: clamp(22px, 2.1vw, 26px); font-weight: 700; letter-spacing: -.02em; }
     .section-nav { position: sticky; top: 24px; flex: 0 0 200px; max-height: calc(100vh - 48px); margin-top: 56px; overflow-y: auto; }
     .section-nav-title { margin: 0 0 12px; color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     .section-nav ol { position: relative; display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
@@ -50,6 +50,7 @@
     section { margin-top: 20px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; scroll-margin-top: 16px; }
     .section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     h2 { margin: 4px 0 10px; font-size: 24px; letter-spacing: -.02em; }
+    section h2 { font-size: clamp(20px, 1.8vw, 22px); }
     section p { margin: 0 0 12px; color: #536177; }
     .todo { margin: 12px 0 0; padding: 14px 16px; border: 1px dashed #b8c4da; border-radius: 10px; background: #f8faff; color: #536177; font-size: 14px; }
     .todo strong { color: #172033; }
@@ -145,7 +146,7 @@
     <p class="section-nav-title" data-en="In this case study">W tym case study</p>
     <ol>
       <li class="nav-group" data-en="Discovery">Discovery</li>
-      <li><a href="#odbiorcy"><span class="nav-number" aria-hidden="true">1</span><span data-en="Audience and problem">Odbiorcy i problem</span></a></li>
+      <li><a href="#odbiorcy"><span class="nav-number" aria-hidden="true">1</span><span data-en="Problem and audience">Problem i odbiorcy</span></a></li>
       <li><a href="#vision"><span class="nav-number" aria-hidden="true">2</span>Product Vision</a></li>
       <li><a href="#metryki"><span class="nav-number" aria-hidden="true">3</span><span data-en="Success metrics">Wskaźniki sukcesu</span></a></li>
       <li class="nav-group" data-en="Delivery">Delivery</li>
@@ -158,19 +159,19 @@
     </ol>
   </nav>
   <main>
-    <div class="eyebrow">Case study · Product Manager</div>
+    <div class="eyebrow">Case study · Product &amp; Delivery</div>
     <h1 data-en="How I lead a product: Agile Health Check">Jak prowadzę produkt: Agile Health Check</h1>
     <p class="intro" data-en="This case study explains the problem Agile Health Check addresses, the product decisions I made, and how I used AI tools to develop it.">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
 
     <aside class="persona about-me" aria-labelledby="about-me-title">
       <h3 id="about-me-title" data-en="About me">O mnie</h3>
       <p data-en="I’m a Product &amp; Delivery Manager with 14 years of experience in IT. I bring together user, team, and business perspectives to guide a product from problem discovery to launch.">Jestem Product &amp; Delivery Managerem z 14-letnim doświadczeniem w IT. Łączę perspektywę użytkowników, zespołów i biznesu, prowadząc produkt od rozpoznania problemu do jego uruchomienia.</p>
-      <a class="button" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="Connect with me on LinkedIn">Poznaj mnie na LinkedIn</a>
+      <a class="button" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="Let’s connect on LinkedIn">Połączmy się na LinkedIn</a>
     </aside>
 
     <nav class="mobile-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
       <span class="mobile-nav-group" data-en="Discovery">Discovery</span>
-      <a href="#odbiorcy" data-en="Audience and problem">Odbiorcy i problem</a>
+      <a href="#odbiorcy" data-en="Problem and audience">Problem i odbiorcy</a>
       <a href="#vision">Product Vision</a>
       <a href="#metryki" data-en="Success metrics">Wskaźniki sukcesu</a>
       <span class="mobile-nav-group" data-en="Delivery">Delivery</span>
@@ -186,7 +187,7 @@
 
     <section id="odbiorcy">
       <div class="section-number">1</div>
-      <h2 data-en="Audience and problem">Odbiorcy i problem</h2>
+      <h2 data-en="Problem and audience">Problem i odbiorcy</h2>
       <p data-en="Technology teams may lack a shared, structured view of how people in different roles perceive collaboration and ways of working. This makes it harder to discuss what is working well and what could be improved.">Zespołom technologicznym może brakować wspólnego, uporządkowanego obrazu tego, jak osoby w różnych rolach postrzegają współpracę i sposób pracy. To utrudnia rozmowę o tym, co działa dobrze, a co warto usprawnić.</p>
       <p data-en="Organizations do not always have a structured way to gather perspectives from people across teams. I wanted to find one shared tool that could collect this input from all teams at once. Such a view could support conversations within teams and help identify topics to discuss across the organization.">W organizacjach nie zawsze istnieje badanie, które w uporządkowany sposób zbiera perspektywy osób z różnych zespołów. Szukałem jednego wspólnego narzędzia, które pozwoliłoby zebrać te informacje od wszystkich zespołów jednocześnie. Taki obraz może pomóc zarówno w rozmowie wewnątrz zespołów, jak i w określeniu tematów do dyskusji na poziomie całej organizacji.</p>
       <p data-en="In organizations going through an Agile transformation, such a tool can help uncover problems and needs and align improvement efforts across teams.">W organizacjach przechodzących transformację Agile takie narzędzie może wspierać odkrywanie problemów i potrzeb oraz pomagać w uzgadnianiu kierunku usprawnień ponad zespołami.</p>
