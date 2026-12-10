@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Adam Cygan — Product Manager · Agile Health Check</title>
+  <title data-en="Adam Cygan — Product Manager · Agile Health Check">Adam Cygan — Product Manager · Agile Health Check</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     :root {
@@ -17,6 +17,10 @@
     body { margin: 0; line-height: 1.6; }
     header { background: #fff; border-bottom: 1px solid #e3e8f0; }
     .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
+    .language-switch { display: flex; gap: 4px; padding: 3px; border: 1px solid #e3e8f0; border-radius: 999px; background: #f8faff; }
+    .language-switch button { padding: 5px 10px; border: 0; border-radius: 999px; background: transparent; color: #536177; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
+    .language-switch button:focus-visible { outline: 2px solid #2457d6; outline-offset: 2px; }
     .portrait { display: block; width: 64px; height: 64px; padding: 4px; border: 3px solid #2457d6; border-radius: 50%; object-fit: contain; }
     .author { color: #536177; font-size: 14px; font-weight: 600; }
     .page-layout { display: flex; align-items: flex-start; gap: 32px; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
@@ -123,247 +127,291 @@
     <div class="header-inner">
       <img class="portrait" src="adam-cygan.png" alt="Adam Cygan" width="64" height="64">
       <span class="author">Adam Cygan · Product Manager</span>
+      <div class="language-switch" role="group" aria-label="Język strony">
+        <button type="button" data-language="pl" aria-pressed="true">PL</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </header>
   <div class="page-layout">
-  <nav class="section-nav" aria-label="Sekcje strony">
-    <p class="section-nav-title">W tym case study</p>
+  <nav class="section-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
+    <p class="section-nav-title" data-en="In this case study">W tym case study</p>
     <ol>
-      <li><a href="#odbiorcy"><span class="nav-number" aria-hidden="true">1</span>Odbiorcy i problem</a></li>
+      <li><a href="#odbiorcy"><span class="nav-number" aria-hidden="true">1</span><span data-en="Audience and problem">Odbiorcy i problem</span></a></li>
       <li><a href="#vision"><span class="nav-number" aria-hidden="true">2</span>Product Vision</a></li>
-      <li><a href="#backlog"><span class="nav-number" aria-hidden="true">3</span>Backlog i priorytety</a></li>
-      <li><a href="#prototyp"><span class="nav-number" aria-hidden="true">4</span>Prototyp</a></li>
-      <li><a href="#metryki"><span class="nav-number" aria-hidden="true">5</span>Metryki sukcesu</a></li>
-      <li><a href="#roadmapa"><span class="nav-number" aria-hidden="true">6</span>Roadmapa</a></li>
-      <li><a href="#ai"><span class="nav-number" aria-hidden="true">7</span>Narzędzia AI</a></li>
+      <li><a href="#backlog"><span class="nav-number" aria-hidden="true">3</span><span data-en="Backlog and priorities">Backlog i priorytety</span></a></li>
+      <li><a href="#prototyp"><span class="nav-number" aria-hidden="true">4</span><span data-en="Prototype">Prototyp</span></a></li>
+      <li><a href="#metryki"><span class="nav-number" aria-hidden="true">5</span><span data-en="Success metrics">Metryki sukcesu</span></a></li>
+      <li><a href="#roadmapa"><span class="nav-number" aria-hidden="true">6</span>Roadmap</a></li>
+      <li><a href="#ai"><span class="nav-number" aria-hidden="true">7</span><span data-en="AI tools">Narzędzia AI</span></a></li>
       <li><a href="#audio"><span class="nav-number" aria-hidden="true">8</span>Podcast</a></li>
     </ol>
   </nav>
   <main>
     <div class="eyebrow">Case study · Product Manager</div>
-    <h1>Jak prowadzę produkt: Agile Health Check</h1>
-    <p class="intro">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
+    <h1 data-en="How I lead a product: Agile Health Check">Jak prowadzę produkt: Agile Health Check</h1>
+    <p class="intro" data-en="This case study explains the problem Agile Health Check addresses, the product decisions I made, and how I used AI tools to develop it.">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
 
-    <nav class="mobile-nav" aria-label="Sekcje strony">
-      <a href="#odbiorcy">Odbiorcy i problem</a>
+    <nav class="mobile-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
+      <a href="#odbiorcy" data-en="Audience and problem">Odbiorcy i problem</a>
       <a href="#vision">Product Vision</a>
-      <a href="#backlog">Backlog i priorytety</a>
-      <a href="#prototyp">Prototyp</a>
-      <a href="#metryki">Metryki sukcesu</a>
-      <a href="#roadmapa">Roadmapa</a>
-      <a href="#ai">Narzędzia AI</a>
+      <a href="#backlog" data-en="Backlog and priorities">Backlog i priorytety</a>
+      <a href="#prototyp" data-en="Prototype">Prototyp</a>
+      <a href="#metryki" data-en="Success metrics">Metryki sukcesu</a>
+      <a href="#roadmapa">Roadmap</a>
+      <a href="#ai" data-en="AI tools">Narzędzia AI</a>
       <a href="#audio">Podcast</a>
     </nav>
 
     <section id="odbiorcy">
       <div class="section-number">1</div>
-      <h2>Odbiorcy i problem</h2>
-      <p>Zespołom technologicznym może brakować wspólnego, uporządkowanego obrazu tego, jak osoby w różnych rolach postrzegają współpracę i sposób pracy. To utrudnia rozmowę o tym, co działa dobrze, a co warto usprawnić.</p>
-      <p>W organizacjach nie zawsze istnieje badanie, które w uporządkowany sposób zbiera perspektywy osób z różnych zespołów. Szukałem jednego wspólnego narzędzia, które pozwoliłoby zebrać te informacje od wszystkich zespołów jednocześnie. Taki obraz może pomóc zarówno w rozmowie wewnątrz zespołów, jak i w określeniu tematów do dyskusji na poziomie całej organizacji.</p>
-      <p>W organizacjach przechodzących transformację Agile takie narzędzie może wspierać odkrywanie problemów i potrzeb oraz pomagać w uzgadnianiu kierunku usprawnień ponad zespołami.</p>
-      <p>Obserwując retrospektywy i wynikające z nich działania wielu zespołów w dużej organizacji, zauważyłem, że każdy zespół pracuje w innym kontekście — nad różnymi produktami i w różnych technologiach. Brakowało natomiast wspólnego sposobu spojrzenia na proces ponad zespołami. To utrudniało zebranie ich perspektyw w jeden obraz i wskazanie wspólnych tematów do rozmowy.</p>
-      <p><strong>Proto-persony:</strong> zainteresowanie menedżera wynika z mojej obserwacji; opisane potrzeby są założeniami do sprawdzenia.</p>
+      <h2 data-en="Audience and problem">Odbiorcy i problem</h2>
+      <p data-en="Technology teams may lack a shared, structured view of how people in different roles perceive collaboration and ways of working. This makes it harder to discuss what is working well and what could be improved.">Zespołom technologicznym może brakować wspólnego, uporządkowanego obrazu tego, jak osoby w różnych rolach postrzegają współpracę i sposób pracy. To utrudnia rozmowę o tym, co działa dobrze, a co warto usprawnić.</p>
+      <p data-en="Organizations do not always have a structured way to gather perspectives from people across teams. I wanted to find one shared tool that could collect this input from all teams at once. Such a view could support conversations within teams and help identify topics to discuss across the organization.">W organizacjach nie zawsze istnieje badanie, które w uporządkowany sposób zbiera perspektywy osób z różnych zespołów. Szukałem jednego wspólnego narzędzia, które pozwoliłoby zebrać te informacje od wszystkich zespołów jednocześnie. Taki obraz może pomóc zarówno w rozmowie wewnątrz zespołów, jak i w określeniu tematów do dyskusji na poziomie całej organizacji.</p>
+      <p data-en="In organizations going through an Agile transformation, such a tool can help uncover problems and needs and align improvement efforts across teams.">W organizacjach przechodzących transformację Agile takie narzędzie może wspierać odkrywanie problemów i potrzeb oraz pomagać w uzgadnianiu kierunku usprawnień ponad zespołami.</p>
+      <p data-en="While observing retrospectives and follow-up actions across many teams in a large organization, I noticed that every team worked in a different context, with different products and technologies. What was missing was a shared way to look at ways of working across teams. This made it difficult to bring their perspectives together and identify common topics for discussion.">Obserwując retrospektywy i wynikające z nich działania wielu zespołów w dużej organizacji, zauważyłem, że każdy zespół pracuje w innym kontekście — nad różnymi produktami i w różnych technologiach. Brakowało natomiast wspólnego sposobu spojrzenia na proces ponad zespołami. To utrudniało zebranie ich perspektyw w jeden obraz i wskazanie wspólnych tematów do rozmowy.</p>
+      <p><strong data-en="Proto-personas:">Proto-persony:</strong> <span data-en="The manager's interest is based on my observation; the needs described are assumptions to validate.">zainteresowanie menedżera wynika z mojej obserwacji; opisane potrzeby są założeniami do sprawdzenia.</span></p>
       <div class="personas">
         <article class="persona">
           <img src="persona-zespol.jpg" alt="" width="300" height="324">
-          <h3>Członek zespołu</h3>
-          <p>Chce przekazać swoją perspektywę i porozmawiać o tym, co działa, a co utrudnia pracę.</p>
+          <h3 data-en="Team member">Członek zespołu</h3>
+          <p data-en="Wants to share their perspective and discuss what is working and what is getting in the way.">Chce przekazać swoją perspektywę i porozmawiać o tym, co działa, a co utrudnia pracę.</p>
         </article>
         <article class="persona">
           <img src="persona-scrum-master.jpg" alt="" width="300" height="324">
-          <h3>Osoba wspierająca zespół</h3>
-          <p>Np. Scrum Master lub Agile Coach; chce pomóc w omówieniu perspektyw i wybraniu usprawnień. Product Owner również może inicjować taką rozmowę, zależnie od kontekstu.</p>
+          <h3 data-en="Team facilitator">Osoba wspierająca zespół</h3>
+          <p data-en="For example, a Scrum Master or Agile Coach who wants to help discuss different perspectives and choose improvements. Depending on the context, a Product Owner may also initiate this conversation.">Np. Scrum Master lub Agile Coach; chce pomóc w omówieniu perspektyw i wybraniu usprawnień. Product Owner również może inicjować taką rozmowę, zależnie od kontekstu.</p>
         </article>
         <article class="persona">
           <img src="persona-manager.jpg" alt="" width="300" height="324">
-          <h3>Menedżer średniego szczebla</h3>
-          <p>Chce zrozumieć perspektywy wielu zespołów i znaleźć tematy do rozmowy ponad nimi, bez sprowadzania wyników do rankingu zespołów.</p>
+          <h3 data-en="Middle manager">Menedżer średniego szczebla</h3>
+          <p data-en="Wants to understand the perspectives of multiple teams and find topics for cross-team discussion without reducing the results to a team ranking.">Chce zrozumieć perspektywy wielu zespołów i znaleźć tematy do rozmowy ponad nimi, bez sprowadzania wyników do rankingu zespołów.</p>
         </article>
       </div>
-      <p class="tools">Narzędzie AI: GitHub Copilot — wsparcie przy opisie odbiorców i proto-person.</p>
+      <p class="tools" data-en="AI tool: GitHub Copilot - support with describing the audience and proto-personas.">Narzędzie AI: GitHub Copilot — wsparcie przy opisie odbiorców i proto-person.</p>
     </section>
 
     <section id="vision">
       <div class="section-number">2</div>
       <h2>Product Vision</h2>
-      <p>Agile Health Check ma pomagać zespołom i organizacjom lepiej rozumieć, jak sposób pracy wspiera współpracę oraz dostarczanie wartości. Zbierając perspektywy osób z różnych zespołów, ma tworzyć wspólny punkt wyjścia do rozmowy — zarówno w zespołach, jak i na poziomie organizacji. Wizją jest wspieranie świadomych decyzji o usprawnieniach z uwzględnieniem różnego kontekstu zespołów.</p>
-      <p>Warianty pytań mogą być dopasowane do podejścia zespołu, np. Scrum, Kanban lub Lean. Wyniki pokazują perspektywy uczestników, nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
-      <p>Film przedstawia wizję produktu. Obecny prototyp nie zbiera ani nie zapisuje prawdziwych odpowiedzi.</p>
-      <video class="product-video" controls preload="metadata" aria-label="Agile Health Check — wprowadzenie do wizji produktu">
+      <p data-en="Agile Health Check aims to help teams and organizations better understand how their ways of working support collaboration and value delivery. By bringing together perspectives from people across teams, it aims to create a shared starting point for discussion, both within teams and across the organization. The vision is to support informed improvement decisions that take different team contexts into account.">Agile Health Check ma pomagać zespołom i organizacjom lepiej rozumieć, jak sposób pracy wspiera współpracę oraz dostarczanie wartości. Zbierając perspektywy osób z różnych zespołów, ma tworzyć wspólny punkt wyjścia do rozmowy — zarówno w zespołach, jak i na poziomie organizacji. Wizją jest wspieranie świadomych decyzji o usprawnieniach z uwzględnieniem różnego kontekstu zespołów.</p>
+      <p data-en="Question sets can be tailored to a team's approach, such as Scrum, Kanban, or Lean. Results reflect participants' perspectives; they are not a ranking or a direct measure of business value.">Warianty pytań mogą być dopasowane do podejścia zespołu, np. Scrum, Kanban lub Lean. Wyniki pokazują perspektywy uczestników, nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
+      <p data-en="The video presents the product vision and is in Polish. The current prototype does not collect or store real responses.">Film przedstawia wizję produktu. Obecny prototyp nie zbiera ani nie zapisuje prawdziwych odpowiedzi.</p>
+      <video class="product-video" controls preload="metadata" aria-label="Agile Health Check — wprowadzenie do wizji produktu" data-en-aria-label="Agile Health Check - introduction to the product vision (in Polish)">
         <source src="Agile Health Check — wprowadzenie_720p_caption.mp4" type="video/mp4">
-        Twoja przeglądarka nie obsługuje odtwarzania filmu. <a href="Agile Health Check — wprowadzenie_720p_caption.mp4">Pobierz film</a>.
+        <span data-en="Your browser does not support video playback.">Twoja przeglądarka nie obsługuje odtwarzania filmu.</span> <a href="Agile Health Check — wprowadzenie_720p_caption.mp4" data-en="Download the video">Pobierz film</a>.
       </video>
       <details class="transcript">
-        <summary>Transkrypcja filmu</summary>
-        <p>W organizacji zespoły pracują nad różnymi produktami i w różnych technologiach. Łatwo wtedy stracić wspólny obraz tego, co działa dobrze, a co wymaga uwagi.</p>
-        <p>Dlatego rozwijam Agile Health Check — narzędzie, które pomaga zbierać perspektywy zespołów i rozpoczynać rozmowę o usprawnieniach. Nie tylko wewnątrz zespołów, ale też między nimi a menedżerami.</p>
-        <p>Moim celem jest wspierać lepsze zrozumienie, współpracę i świadome decyzje. Wyniki nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
-        <p>Obecna wersja to prototyp ankiety Lean z fikcyjnym podsumowaniem. To pierwszy krok w kierunku narzędzia dla różnych sposobów pracy.</p>
+        <summary data-en="English translation of the video transcript">Transkrypcja filmu</summary>
+        <p data-en="In an organization, teams work on different products and with different technologies. It can be easy to lose sight of what is working well and what needs attention.">W organizacji zespoły pracują nad różnymi produktami i w różnych technologiach. Łatwo wtedy stracić wspólny obraz tego, co działa dobrze, a co wymaga uwagi.</p>
+        <p data-en="That is why I am developing Agile Health Check - a tool that helps gather team perspectives and start conversations about improvements, both within teams and between teams and managers.">Dlatego rozwijam Agile Health Check — narzędzie, które pomaga zbierać perspektywy zespołów i rozpoczynać rozmowę o usprawnieniach. Nie tylko wewnątrz zespołów, ale też między nimi a menedżerami.</p>
+        <p data-en="My goal is to support better understanding, collaboration, and informed decisions. The results are not a ranking or a direct measure of business value.">Moim celem jest wspierać lepsze zrozumienie, współpracę i świadome decyzje. Wyniki nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
+        <p data-en="The current version is a Lean survey prototype with a fictional summary. It is a first step towards a tool that supports different ways of working.">Obecna wersja to prototyp ankiety Lean z fikcyjnym podsumowaniem. To pierwszy krok w kierunku narzędzia dla różnych sposobów pracy.</p>
       </details>
-      <p class="tools">Film z rysunkowym awatarem przygotowany przy użyciu HeyGen i AI.</p>
+      <p class="tools" data-en="The video features an illustrated avatar created with HeyGen and AI.">Film z rysunkowym awatarem przygotowany przy użyciu HeyGen i AI.</p>
     </section>
 
     <section id="backlog">
       <div class="section-number">3</div>
-      <h2>Backlog i priorytety</h2>
-      <p>Co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego.</p>
-      <p><strong>Product Goal:</strong> Umożliwić organizacji zebranie perspektyw wielu zespołów w jednym badaniu i wykorzystanie wyników do rozmowy o obszarach wymagających usprawnienia — zarówno w zespołach, jak i na poziomie organizacji. Wspierać dialog i zbliżenie menedżerów do zespołów.</p>
-      <p>To cel przyszłego produktu — obecny prototyp nie zapisuje prawdziwych odpowiedzi.</p>
+      <h2 data-en="Backlog and priorities">Backlog i priorytety</h2>
+      <p data-en="What I built first, what I deferred, and why.">Co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego.</p>
+      <p><strong>Product Goal:</strong> <span data-en="Enable an organization to gather perspectives from multiple teams in one survey and use the results to discuss areas for improvement, both within teams and across the organization. Support dialogue and bring managers closer to teams.">Umożliwić organizacji zebranie perspektyw wielu zespołów w jednym badaniu i wykorzystanie wyników do rozmowy o obszarach wymagających usprawnienia — zarówno w zespołach, jak i na poziomie organizacji. Wspierać dialog i zbliżenie menedżerów do zespołów.</span></p>
+      <p data-en="This is a goal for the future product; the current prototype does not store real responses.">To cel przyszłego produktu — obecny prototyp nie zapisuje prawdziwych odpowiedzi.</p>
       <ol class="backlog-list">
         <li class="backlog-item">
           <details>
-            <summary><span class="backlog-heading"><span class="backlog-status">1 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l3 3 7-7"/></svg> Done</span><strong class="backlog-title">Prototyp ankiety Lean</strong></span></summary>
-            <p>Przykładowa ankieta i fikcyjne podsumowanie pokazują, jak narzędzie może pomóc zespołom i menedżerom rozpocząć rozmowę o usprawnieniach.</p>
+            <summary><span class="backlog-heading"><span class="backlog-status">1 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l3 3 7-7"/></svg> <span data-en="Done">Done</span></span><strong class="backlog-title" data-en="Lean survey prototype">Prototyp ankiety Lean</strong></span></summary>
+            <p data-en="A sample survey and fictional summary show how the tool could help teams and managers start conversations about improvements.">Przykładowa ankieta i fikcyjne podsumowanie pokazują, jak narzędzie może pomóc zespołom i menedżerom rozpocząć rozmowę o usprawnieniach.</p>
           </details>
         </li>
         <li class="backlog-item">
           <details>
-            <summary><span class="backlog-heading"><span class="backlog-status">2 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg> Planned</span><strong class="backlog-title">Rozmowy z potencjalnymi użytkownikami</strong></span></summary>
-            <p>Pokazać prototyp osobom z różnych perspektyw, np. członkowi zespołu, Scrum Masterowi i menedżerowi. Sprawdzić, czy rozumieją cel badania, czy podsumowanie pomaga rozpocząć rozmowę oraz czego potrzebują, aby zaufać wynikom i ich używać.</p>
+            <summary><span class="backlog-heading"><span class="backlog-status">2 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg> <span data-en="Planned">Planned</span></span><strong class="backlog-title" data-en="Interviews with potential users">Rozmowy z potencjalnymi użytkownikami</strong></span></summary>
+            <p data-en="Show the prototype to people with different perspectives, such as a team member, Scrum Master, and manager. Check whether they understand the purpose of the survey, whether the summary helps start a conversation, and what they need to trust and use the results.">Pokazać prototyp osobom z różnych perspektyw, np. członkowi zespołu, Scrum Masterowi i menedżerowi. Sprawdzić, czy rozumieją cel badania, czy podsumowanie pomaga rozpocząć rozmowę oraz czego potrzebują, aby zaufać wynikom i ich używać.</p>
           </details>
         </li>
         <li class="backlog-item">
           <details>
-            <summary><span class="backlog-heading"><span class="backlog-status">3 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 5.5a2.5 2.5 0 1 1 4.4 1.6C8.7 8.3 8 8.4 8 10"/><path d="M8 13h.01"/></svg> To decide</span><strong class="backlog-title">Wybór kolejnych priorytetów</strong></span></summary>
-            <p>Na podstawie wniosków zdecydować, co rozwijać dalej — np. pytania, prezentację wyników lub możliwość zbierania prawdziwych odpowiedzi.</p>
+            <summary><span class="backlog-heading"><span class="backlog-status">3 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 5.5a2.5 2.5 0 1 1 4.4 1.6C8.7 8.3 8 8.4 8 10"/><path d="M8 13h.01"/></svg> <span data-en="To decide">To decide</span></span><strong class="backlog-title" data-en="Choose the next priorities">Wybór kolejnych priorytetów</strong></span></summary>
+            <p data-en="Use the findings to decide what to develop next, such as the questions, results presentation, or the ability to collect real responses.">Na podstawie wniosków zdecydować, co rozwijać dalej — np. pytania, prezentację wyników lub możliwość zbierania prawdziwych odpowiedzi.</p>
           </details>
         </li>
       </ol>
       <div class="backlog-item">
         <details>
-          <summary><span class="backlog-heading"><strong class="backlog-title">Poza zakresem obecnego prototypu</strong></span></summary>
-          <p>Zbieranie i zapisywanie prawdziwych odpowiedzi, wyniki na poziomie organizacji oraz dostępne ankiety w wariantach Scrum i Kanban. Obecne podsumowanie wykorzystuje dane fikcyjne.</p>
+          <summary><span class="backlog-heading"><strong class="backlog-title" data-en="Out of scope for the current prototype">Poza zakresem obecnego prototypu</strong></span></summary>
+          <p data-en="Collecting and storing real responses, organization-wide results, and available Scrum and Kanban survey variants. The current summary uses fictional data.">Zbieranie i zapisywanie prawdziwych odpowiedzi, wyniki na poziomie organizacji oraz dostępne ankiety w wariantach Scrum i Kanban. Obecne podsumowanie wykorzystuje dane fikcyjne.</p>
         </details>
       </div>
     </section>
 
     <section id="prototyp">
       <div class="section-number">4</div>
-      <h2>Prototyp</h2>
-      <p>Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
-      <p>Przy opracowaniu pytań korzystałem ze wsparcia asystenta AI. W pracy nad badaniem dla konkretnej organizacji dodatkowo skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
-      <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener">Otwórz prototyp</a>
+      <h2 data-en="Prototype">Prototyp</h2>
+      <p data-en="A working Lean survey prototype with a sample summary. The summary uses fictional data.">Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
+      <p data-en="I used an AI assistant to help develop the questions. For a survey in a specific organization, I would also consult people responsible for Agile practices to account for the teams' context and the company's ways of working.">Przy opracowaniu pytań korzystałem ze wsparcia asystenta AI. W pracy nad badaniem dla konkretnej organizacji dodatkowo skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
+      <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener" data-en="Open the prototype">Otwórz prototyp</a>
       <div class="persona feedback">
-        <h3>Opinie o prototypie</h3>
-        <blockquote>„Zbieranie danych dotyczacych personelu oraz procesu”</blockquote>
-        <p>Menedżer zwrócił uwagę na wartość możliwości zebrania opinii od pracowników niezależnie od formy zatrudnienia i dostępu do badań organizacyjnych.</p>
-        <blockquote>„Wystawmy laurkę naszej zwinności”</blockquote>
-        <p>Developer chciał sprawdzić, co działa dobrze.</p>
+        <h3 data-en="Feedback on the prototype">Opinie o prototypie</h3>
+        <blockquote data-en="“Collecting data about employees and processes”">„Zbieranie danych dotyczacych personelu oraz procesu”</blockquote>
+        <p data-en="A manager highlighted the value of gathering feedback from employees regardless of their employment type or access to organizational surveys.">Menedżer zwrócił uwagę na wartość możliwości zebrania opinii od pracowników niezależnie od formy zatrudnienia i dostępu do badań organizacyjnych.</p>
+        <blockquote data-en="“Let's give ourselves a gold star for our agility”">„Wystawmy laurkę naszej zwinności”</blockquote>
+        <p data-en="A developer wanted to find out what was working well.">Developer chciał sprawdzić, co działa dobrze.</p>
       </div>
-      <p class="tools">Narzędzia AI: asystent AI przy opracowaniu pytań.</p>
+      <p class="tools" data-en="AI tools: an AI assistant helped develop the questions.">Narzędzia AI: asystent AI przy opracowaniu pytań.</p>
     </section>
 
     <section id="metryki">
       <div class="section-number">5</div>
-      <h2>Metryki sukcesu</h2>
-      <p>Po czym poznam, że produkt działa.</p>
+      <h2 data-en="Success metrics">Metryki sukcesu</h2>
+      <p data-en="How I will know whether the product is working.">Po czym poznam, że produkt działa.</p>
       <div class="metrics-grid">
         <div class="persona metric-main">
-          <h3>Proponowana główna metryka</h3>
-          <p>Odsetek zespołów, które po badaniu omówiły wyniki wspólnie z menedżerem i wybrały obszar do usprawnienia.</p>
+          <h3 data-en="Proposed primary metric">Proponowana główna metryka</h3>
+          <p data-en="The percentage of teams that discussed the results with their manager after the survey and chose an area to improve.">Odsetek zespołów, które po badaniu omówiły wyniki wspólnie z menedżerem i wybrały obszar do usprawnienia.</p>
         </div>
         <div class="persona">
-          <h3>Jak i kiedy?</h3>
-          <p>Po czterech tygodniach od badania zapytać osobę prowadzącą rozmowę w każdym zespole uczestniczącym w pilotażu, czy zespół omówił wyniki z menedżerem i wybrał obszar do usprawnienia.</p>
+          <h3 data-en="How and when?">Jak i kiedy?</h3>
+          <p data-en="Four weeks after the survey, ask the person facilitating the discussion in each participating team whether the team reviewed the results with its manager and chose an area to improve.">Po czterech tygodniach od badania zapytać osobę prowadzącą rozmowę w każdym zespole uczestniczącym w pilotażu, czy zespół omówił wyniki z menedżerem i wybrał obszar do usprawnienia.</p>
         </div>
         <div class="persona">
-          <h3>Jak obliczyć?</h3>
-          <p>Liczba zespołów, które odpowiedziały „tak” na oba pytania, podzielona przez liczbę wszystkich zespołów uczestniczących w pilotażu. Brak odpowiedzi pokażę osobno, nie jako „nie”; rzeczywisty odsetek może być wyższy. Próg sukcesu pozostaje do ustalenia.</p>
+          <h3 data-en="How to calculate it?">Jak obliczyć?</h3>
+          <p data-en="The number of teams that answered yes to both questions, divided by the total number of teams in the pilot. I will report non-responses separately rather than counting them as no; the actual percentage may be higher. The success threshold is still to be determined.">Liczba zespołów, które odpowiedziały „tak” na oba pytania, podzielona przez liczbę wszystkich zespołów uczestniczących w pilotażu. Brak odpowiedzi pokażę osobno, nie jako „nie”; rzeczywisty odsetek może być wyższy. Próg sukcesu pozostaje do ustalenia.</p>
         </div>
       </div>
-      <p>To propozycja do sprawdzenia w przyszłym pilotażu, nie wynik obecnego prototypu. Metryka pokazuje podjęcie rozmowy i decyzji, ale sama w sobie nie dowodzi poprawy współpracy.</p>
-      <h3>Proponowane metryki uzupełniające</h3>
+      <p data-en="This is a proposal to test in a future pilot, not a result from the current prototype. The metric shows that a discussion and decision took place, but it does not by itself prove that collaboration improved.">To propozycja do sprawdzenia w przyszłym pilotażu, nie wynik obecnego prototypu. Metryka pokazuje podjęcie rozmowy i decyzji, ale sama w sobie nie dowodzi poprawy współpracy.</p>
+      <h3 data-en="Proposed supporting metrics">Proponowane metryki uzupełniające</h3>
       <div class="metrics-grid">
         <div class="persona">
-          <h3>Eksperymenty usprawniające</h3>
-          <p>Ile zespołów rozpoczęło mały eksperyment dotyczący wybranego obszaru.</p>
+          <h3 data-en="Improvement experiments">Eksperymenty usprawniające</h3>
+          <p data-en="How many teams started a small experiment related to their chosen area.">Ile zespołów rozpoczęło mały eksperyment dotyczący wybranego obszaru.</p>
         </div>
         <div class="persona">
-          <h3>Powrót do wniosków</h3>
-          <p>Ile zespołów po ustalonym czasie omówiło, czego nauczyły się z eksperymentu i co zrobią dalej.</p>
+          <h3 data-en="Follow-up on learnings">Powrót do wniosków</h3>
+          <p data-en="How many teams discussed what they learned from the experiment and what they would do next after an agreed period.">Ile zespołów po ustalonym czasie omówiło, czego nauczyły się z eksperymentu i co zrobią dalej.</p>
         </div>
         <div class="persona">
-          <h3>Użyteczność rozmowy</h3>
-          <p>Jak uczestnicy oceniają przydatność rozmowy o wynikach i co warto w niej zmienić.</p>
+          <h3 data-en="Usefulness of the discussion">Użyteczność rozmowy</h3>
+          <p data-en="How participants rate the usefulness of the discussion about the results and what they would change.">Jak uczestnicy oceniają przydatność rozmowy o wynikach i co warto w niej zmienić.</p>
         </div>
       </div>
-      <p>Te propozycje mają wspierać uczenie się i usprawnianie, a nie ranking zespołów. Sposób i termin pomiaru pozostają do ustalenia.</p>
+      <p data-en="These proposals are intended to support learning and improvement, not rank teams. The measurement approach and timing are still to be determined.">Te propozycje mają wspierać uczenie się i usprawnianie, a nie ranking zespołów. Sposób i termin pomiaru pozostają do ustalenia.</p>
     </section>
 
     <section id="roadmapa">
       <div class="section-number">6</div>
-      <h2>Roadmapa</h2>
-      <p>Kierunek rozwoju: od prototypu do narzędzia, które zbiera prawdziwe odpowiedzi.</p>
+      <h2>Roadmap</h2>
+      <p data-en="Direction of development: from a prototype to a tool that collects real responses.">Kierunek rozwoju: od prototypu do narzędzia, które zbiera prawdziwe odpowiedzi.</p>
       <div class="roadmap">
         <ol class="roadmap-list">
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">01</span><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"></div>
-            <h3>Teraz</h3>
-            <p>Pokazać prototyp potencjalnym użytkownikom i zebrać opinie.</p>
+            <h3 data-en="Now">Teraz</h3>
+            <p data-en="Show the prototype to potential users and gather feedback.">Pokazać prototyp potencjalnym użytkownikom i zebrać opinie.</p>
           </li>
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">02</span><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"></div>
-            <h3>Następnie</h3>
-            <p>Na podstawie wniosków przygotować pilotaż z prawdziwymi odpowiedziami, uwzględniając prywatność uczestników.</p>
+            <h3 data-en="Next">Następnie</h3>
+            <p data-en="Based on the findings, prepare a pilot with real responses while taking participant privacy into account.">Na podstawie wniosków przygotować pilotaż z prawdziwymi odpowiedziami, uwzględniając prywatność uczestników.</p>
           </li>
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">03</span><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"></div>
-            <h3>Później</h3>
-            <p>Rozważyć rozwój wyników dla organizacji oraz wariantów Scrum i Kanban.</p>
+            <h3 data-en="Later">Później</h3>
+            <p data-en="Consider developing organization-wide results and Scrum and Kanban survey variants.">Rozważyć rozwój wyników dla organizacji oraz wariantów Scrum i Kanban.</p>
           </li>
         </ol>
       </div>
-      <p>Kolejność dalszych prac może się zmienić po rozmowach z użytkownikami.</p>
+      <p data-en="The order of future work may change after speaking with users.">Kolejność dalszych prac może się zmienić po rozmowach z użytkownikami.</p>
     </section>
 
     <section id="ai">
       <div class="section-number">7</div>
-      <h2>Narzędzia AI użyte w pracy</h2>
-      <p>Przegląd narzędzi i tego, do czego ich użyłem, razem z moimi własnymi decyzjami.</p>
+      <h2 data-en="AI tools used">Narzędzia AI użyte w pracy</h2>
+      <p data-en="An overview of the tools, how I used them, and the decisions I made.">Przegląd narzędzi i tego, do czego ich użyłem, razem z moimi własnymi decyzjami.</p>
       <div class="table-wrap">
         <table class="ai-table">
           <thead>
-            <tr><th scope="col">Zadanie</th><th scope="col">Narzędzie</th><th scope="col">Wsparcie AI</th><th scope="col">Moja rola</th></tr>
+            <tr><th scope="col" data-en="Task">Zadanie</th><th scope="col" data-en="Tool">Narzędzie</th><th scope="col" data-en="AI contribution">Wsparcie AI</th><th scope="col" data-en="My role">Moja rola</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pytania ankiety</th><td>GitHub Copilot</td><td>Pomagał opracować propozycje pytań.</td><td>Wskazałem kierunek i zatwierdzałem treść.</td></tr>
-            <tr><th scope="row">Proto-persony</th><td>GitHub Copilot</td><td>Pomagał opisać propozycje odbiorców i ich potrzeb.</td><td>Wskazałem role i podzieliłem się obserwacjami, a następnie zatwierdziłem treść.</td></tr>
-            <tr><th scope="row">Ilustracje</th><td>Generator obrazów AI</td><td>Przygotował rysunki.</td><td>Wybrałem kierunek i poprawki.</td></tr>
-            <tr><th scope="row">Film</th><td>HeyGen</td><td>Wygenerował film z awatarem.</td><td>Zatwierdziłem scenariusz i wybrałem ustawienia.</td></tr>
-            <tr><th scope="row">Podcast</th><td>NotebookLM</td><td>Wygenerował podsumowanie audio na podstawie materiałów o produkcie.</td><td>Przygotowałem materiały i wskazałem, na czym ma się skupić nagranie.</td></tr>
+            <tr><th scope="row" data-en="Survey questions">Pytania ankiety</th><td>GitHub Copilot</td><td data-en="Helped develop draft questions.">Pomagał opracować propozycje pytań.</td><td data-en="I set the direction and approved the content.">Wskazałem kierunek i zatwierdzałem treść.</td></tr>
+            <tr><th scope="row">Proto-personas</th><td>GitHub Copilot</td><td data-en="Helped describe potential users and their needs.">Pomagał opisać propozycje odbiorców i ich potrzeb.</td><td data-en="I identified the roles, shared my observations, and approved the content.">Wskazałem role i podzieliłem się obserwacjami, a następnie zatwierdziłem treść.</td></tr>
+            <tr><th scope="row" data-en="Illustrations">Ilustracje</th><td data-en="AI image generator">Generator obrazów AI</td><td data-en="Created the illustrations.">Przygotował rysunki.</td><td data-en="I chose the direction and revisions.">Wybrałem kierunek i poprawki.</td></tr>
+            <tr><th scope="row" data-en="Video">Film</th><td>HeyGen</td><td data-en="Generated a video with an avatar.">Wygenerował film z awatarem.</td><td data-en="I approved the script and selected the settings.">Zatwierdziłem scenariusz i wybrałem ustawienia.</td></tr>
+            <tr><th scope="row">Podcast</th><td>NotebookLM</td><td data-en="Generated an audio summary based on product materials.">Wygenerował podsumowanie audio na podstawie materiałów o produkcie.</td><td data-en="I prepared the materials and set the focus for the recording.">Przygotowałem materiały i wskazałem, na czym ma się skupić nagranie.</td></tr>
           </tbody>
         </table>
       </div>
       <div class="persona ai-decisions">
-        <h3>Moje decyzje produktowe</h3>
+        <h3 data-en="My product decisions">Moje decyzje produktowe</h3>
         <ul>
-          <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong>Kierunek produktu:</strong> uwzględniłem potrzeby zespołów i menedżerów oraz rozmowę ponad zespołami.</span></li>
-          <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong>Zakres pierwszej wersji:</strong> wybrałem prototyp Lean z fikcyjnym podsumowaniem, bez zbierania prawdziwych odpowiedzi.</span></li>
-          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong>Zachęcenie do udziału:</strong> na podstawie opinii menedżera zadbałem o komunikację z menedżerem wyższego szczebla, aby wzmocnić przekaz zachęcający do udziału w ankiecie.</span></li>
-          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong>Dalsze decyzje:</strong> przed rozbudową produktu planuję sprawdzić prototyp z potencjalnymi użytkownikami.</span></li>
+          <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong data-en="Product direction:">Kierunek produktu:</strong> <span data-en="I considered the needs of teams and managers, as well as the value of cross-team conversations.">uwzględniłem potrzeby zespołów i menedżerów oraz rozmowę ponad zespołami.</span></span></li>
+          <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong data-en="First version scope:">Zakres pierwszej wersji:</strong> <span data-en="I chose a Lean prototype with a fictional summary and no collection of real responses.">wybrałem prototyp Lean z fikcyjnym podsumowaniem, bez zbierania prawdziwych odpowiedzi.</span></span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Encouraging participation:">Zachęcenie do udziału:</strong> <span data-en="Based on a manager's feedback, I included communication with senior managers to strengthen the message encouraging people to take part in the survey.">na podstawie opinii menedżera zadbałem o komunikację z menedżerem wyższego szczebla, aby wzmocnić przekaz zachęcający do udziału w ankiecie.</span></span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Next decisions:">Dalsze decyzje:</strong> <span data-en="Before expanding the product, I plan to test the prototype with potential users.">przed rozbudową produktu planuję sprawdzić prototyp z potencjalnymi użytkownikami.</span></span></li>
         </ul>
       </div>
-      <p>Wsparcie AI nie zastępuje konsultacji z prawdziwymi użytkownikami.</p>
+      <p data-en="AI support does not replace consultation with real users.">Wsparcie AI nie zastępuje konsultacji z prawdziwymi użytkownikami.</p>
     </section>
 
     <section id="audio">
       <div class="section-number">8</div>
       <h2>Podcast / audio</h2>
-      <p>Krótkie podsumowanie produktu w formie audio.</p>
-      <audio class="podcast-audio" controls preload="metadata" aria-label="Podcast o Agile Health Check">
+      <p data-en="A short audio summary of the product. The recording is in Polish.">Krótkie podsumowanie produktu w formie audio.</p>
+      <audio class="podcast-audio" controls preload="metadata" aria-label="Podcast o Agile Health Check" data-en-aria-label="Agile Health Check podcast (in Polish)">
         <source src="Prototyp_Agile_Health_Check_bez_kodu.m4a" type="audio/mp4">
-        Twoja przeglądarka nie obsługuje odtwarzania audio. <a href="Prototyp_Agile_Health_Check_bez_kodu.m4a">Pobierz podcast</a>.
+        <span data-en="Your browser does not support audio playback.">Twoja przeglądarka nie obsługuje odtwarzania audio.</span> <a href="Prototyp_Agile_Health_Check_bez_kodu.m4a" data-en="Download the podcast">Pobierz podcast</a>.
       </audio>
-      <p class="tools">Podcast wygenerowany przy użyciu NotebookLM na podstawie materiałów o produkcie.</p>
+      <p class="tools" data-en="Podcast generated with NotebookLM based on product materials.">Podcast wygenerowany przy użyciu NotebookLM na podstawie materiałów o produkcie.</p>
     </section>
   </main>
   </div>
-  <footer>Autor: Adam Cygan</footer>
-  <a class="back-to-top" href="#top" aria-label="Wróć na górę strony" title="Wróć na górę strony" hidden>
+  <footer><span data-en="Author: Adam Cygan">Autor: Adam Cygan</span></footer>
+  <a class="back-to-top" href="#top" aria-label="Wróć na górę strony" data-en-aria-label="Back to top" title="Wróć na górę strony" data-en-title="Back to top" hidden>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </a>
   <script>
     const backToTop = document.querySelector('.back-to-top');
+    const languageButtons = document.querySelectorAll('[data-language]');
+    const translatableElements = document.querySelectorAll('[data-en]');
+
+    function setLanguage(language) {
+      document.documentElement.lang = language;
+      const pageTitle = document.querySelector('title');
+      if (!pageTitle.hasAttribute('data-pl')) {
+        pageTitle.dataset.pl = pageTitle.textContent;
+      }
+      pageTitle.textContent = language === 'en' ? pageTitle.dataset.en : pageTitle.dataset.pl;
+
+      translatableElements.forEach(element => {
+        if (!element.hasAttribute('data-pl')) {
+          element.dataset.pl = element.textContent;
+        }
+        element.textContent = language === 'en' ? element.dataset.en : element.dataset.pl;
+      });
+
+      document.querySelectorAll('[data-en-aria-label]').forEach(element => {
+        if (!element.hasAttribute('data-pl-aria-label')) {
+          element.dataset.plAriaLabel = element.getAttribute('aria-label');
+        }
+        element.setAttribute('aria-label', language === 'en' ? element.dataset.enAriaLabel : element.dataset.plAriaLabel);
+      });
+      document.querySelectorAll('[data-en-title]').forEach(element => {
+        if (!element.hasAttribute('data-pl-title')) {
+          element.dataset.plTitle = element.getAttribute('title');
+        }
+        element.setAttribute('title', language === 'en' ? element.dataset.enTitle : element.dataset.plTitle);
+      });
+      document.querySelector('.language-switch').setAttribute('aria-label', language === 'en' ? 'Page language' : 'Język strony');
+      languageButtons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      });
+    }
+
+    languageButtons.forEach(button => {
+      button.addEventListener('click', () => setLanguage(button.dataset.language));
+    });
+
     function updateBackToTop() {
       backToTop.hidden = window.scrollY < 200;
     }
