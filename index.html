@@ -63,6 +63,10 @@
     .feedback { margin: 16px 0; }
     .feedback blockquote { margin: 12px 0; color: #172033; font-size: 18px; font-style: italic; text-align: center; }
     .feedback p + blockquote { margin-top: 16px; }
+    .prototype-previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 10px; }
+    .prototype-preview { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #dfe5ef; border-radius: 10px; background: #fff; }
+    .prototype-preview img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+    .prototype-preview figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
     .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
     .metric-main { grid-column: 1 / -1; }
     .backlog-list { display: grid; gap: 8px; margin: 16px 0; padding: 0; list-style: none; }
@@ -122,6 +126,7 @@
       main { padding: 40px 0; }
       section { padding: 20px; }
       .personas { grid-template-columns: 1fr; }
+      .prototype-previews { grid-template-columns: 1fr; }
       .metrics-grid { grid-template-columns: 1fr; }
       .metric-main { grid-column: auto; }
       .roadmap-list { grid-template-columns: 1fr; }
@@ -163,12 +168,6 @@
     <h1 data-en="How I lead a product: Agile Health Check">Jak prowadzę produkt: Agile Health Check</h1>
     <p class="intro" data-en="This case study explains the problem Agile Health Check addresses, the product decisions I made, and how I used AI tools to develop it.">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
 
-    <aside class="persona about-me" aria-labelledby="about-me-title">
-      <h3 id="about-me-title" data-en="About me">O mnie</h3>
-      <p data-en="I’m a Product &amp; Delivery Manager with 14 years of experience in IT. I bring together user, team, and business perspectives to guide a product from problem discovery to launch.">Jestem Product &amp; Delivery Managerem z 14-letnim doświadczeniem w IT. Łączę perspektywę użytkowników, zespołów i biznesu, prowadząc produkt od rozpoznania problemu do jego uruchomienia.</p>
-      <a class="button" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="Let’s connect on LinkedIn">Połączmy się na LinkedIn</a>
-    </aside>
-
     <nav class="mobile-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
       <span class="mobile-nav-group" data-en="Discovery">Discovery</span>
       <a href="#odbiorcy" data-en="Problem and audience">Problem i odbiorcy</a>
@@ -192,7 +191,7 @@
       <p data-en="Organizations do not always have a structured way to gather perspectives from people across teams. I wanted to find one shared tool that could collect this input from all teams at once. Such a view could support conversations within teams and help identify topics to discuss across the organization.">W organizacjach nie zawsze istnieje badanie, które w uporządkowany sposób zbiera perspektywy osób z różnych zespołów. Szukałem jednego wspólnego narzędzia, które pozwoliłoby zebrać te informacje od wszystkich zespołów jednocześnie. Taki obraz może pomóc zarówno w rozmowie wewnątrz zespołów, jak i w określeniu tematów do dyskusji na poziomie całej organizacji.</p>
       <p data-en="In organizations going through an Agile transformation, such a tool can help uncover problems and needs and align improvement efforts across teams.">W organizacjach przechodzących transformację Agile takie narzędzie może wspierać odkrywanie problemów i potrzeb oraz pomagać w uzgadnianiu kierunku usprawnień ponad zespołami.</p>
       <p data-en="While observing retrospectives and follow-up actions across many teams in a large organization, I noticed that every team worked in a different context, with different products and technologies. What was missing was a shared way to look at ways of working across teams. This made it difficult to bring their perspectives together and identify common topics for discussion.">Obserwując retrospektywy i wynikające z nich działania wielu zespołów w dużej organizacji, zauważyłem, że każdy zespół pracuje w innym kontekście — nad różnymi produktami i w różnych technologiach. Brakowało natomiast wspólnego sposobu spojrzenia na proces ponad zespołami. To utrudniało zebranie ich perspektyw w jeden obraz i wskazanie wspólnych tematów do rozmowy.</p>
-      <p><strong data-en="Proto-personas:">Proto-persony:</strong> <span data-en="The manager's interest is based on my observation; the needs described are assumptions to validate.">zainteresowanie menedżera wynika z mojej obserwacji; opisane potrzeby są założeniami do sprawdzenia.</span></p>
+      <p><strong data-en="Proto-personas:">Proto-persony:</strong> <span data-en="I sparked a manager's interest in the concept by showing how it could bring together perspectives from multiple teams. The needs described in the proto-personas remain hypotheses to validate.">Zainteresowałem menedżera koncepcją, pokazując, jak może pomóc zebrać perspektywy wielu zespołów. Potrzeby opisane w proto-personach pozostają hipotezami do sprawdzenia.</span></p>
       <div class="personas">
         <article class="persona">
           <img src="persona-zespol.jpg" alt="" width="300" height="324">
@@ -206,7 +205,7 @@
         </article>
         <article class="persona">
           <img src="persona-manager.jpg" alt="" width="300" height="324">
-          <h3 data-en="Middle manager">Menedżer średniego szczebla</h3>
+          <h3 data-en="Senior-level manager">Menedżer wyższego szczebla</h3>
           <p data-en="Wants to understand the perspectives of multiple teams and find topics for cross-team discussion without reducing the results to a team ranking.">Chce zrozumieć perspektywy wielu zespołów i znaleźć tematy do rozmowy ponad nimi, bez sprowadzania wyników do rankingu zespołów.</p>
         </article>
       </div>
@@ -311,6 +310,16 @@
       <h2 data-en="Prototype">Prototyp</h2>
       <p data-en="A working Lean survey prototype with a sample summary. The summary uses fictional data.">Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
       <p data-en="For a survey in a specific organization, I would consult people responsible for Agile practices to account for the teams' context and the company's ways of working.">W przypadku badania dla konkretnej organizacji skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
+      <div class="prototype-previews">
+        <figure class="prototype-preview">
+          <img src="prototype-preview-survey.png" alt="Podgląd ankiety Lean" data-en-alt="Lean survey preview" loading="lazy" decoding="async">
+          <figcaption data-en="Lean survey">Ankieta Lean</figcaption>
+        </figure>
+        <figure class="prototype-preview">
+          <img src="prototype-preview-summary.png" alt="Podgląd przykładowego podsumowania z fikcyjnymi danymi" data-en-alt="Sample summary preview with fictional data" loading="lazy" decoding="async">
+          <figcaption data-en="Sample summary · fictional data">Przykładowe podsumowanie · fikcyjne dane</figcaption>
+        </figure>
+      </div>
       <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener" data-en="Open the prototype">Otwórz prototyp</a>
       <div class="persona feedback">
         <h3 data-en="Feedback on the prototype">Opinie o prototypie</h3>
@@ -390,6 +399,12 @@
       </audio>
       <p class="tools" data-en="Podcast generated with NotebookLM based on product materials.">Podcast wygenerowany przy użyciu NotebookLM na podstawie materiałów o produkcie.</p>
     </section>
+
+    <aside class="persona about-me" aria-labelledby="about-me-title">
+      <h3 id="about-me-title" data-en="About me">O mnie</h3>
+      <p data-en="I’m a Product &amp; Delivery Manager with 14 years of experience in IT. I bring together user, team, and business perspectives to guide a product from problem discovery to launch.">Jestem Product &amp; Delivery Managerem z 14-letnim doświadczeniem w IT. Łączę perspektywę użytkowników, zespołów i biznesu, prowadząc produkt od rozpoznania problemu do jego uruchomienia.</p>
+      <a class="button" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="Let’s connect on LinkedIn">Połączmy się na LinkedIn</a>
+    </aside>
   </main>
   </div>
   <footer><span data-en="Author: Adam Cygan">Autor: Adam Cygan</span></footer>
@@ -427,6 +442,12 @@
           element.dataset.plTitle = element.getAttribute('title');
         }
         element.setAttribute('title', language === 'en' ? element.dataset.enTitle : element.dataset.plTitle);
+      });
+      document.querySelectorAll('[data-en-alt]').forEach(element => {
+        if (!element.hasAttribute('data-pl-alt')) {
+          element.dataset.plAlt = element.getAttribute('alt');
+        }
+        element.setAttribute('alt', language === 'en' ? element.dataset.enAlt : element.dataset.plAlt);
       });
       document.querySelector('.language-switch').setAttribute('aria-label', language === 'en' ? 'Page language' : 'Język strony');
       languageButtons.forEach(button => {
