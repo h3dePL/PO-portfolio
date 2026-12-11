@@ -80,6 +80,12 @@
     .prototype-preview { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #dfe5ef; border-radius: 10px; background: #fff; }
     .prototype-preview img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
     .prototype-preview figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
+    .product-identity { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); align-items: center; gap: 16px; margin: 16px 0; }
+    .product-identity-lockup { display: flex; align-items: center; gap: 8px; color: #172033; font-size: 15px; font-weight: 700; letter-spacing: -.03em; line-height: 1; white-space: nowrap; }
+    .product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; margin: 0; }
+    @media (max-width: 1100px) {
+      .product-identity { grid-template-columns: 1fr; }
+    }
     .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
     .metric-main { grid-column: 1 / -1; }
     .backlog-list { display: grid; gap: 8px; margin: 16px 0; padding: 0; list-style: none; }
@@ -132,6 +138,7 @@
     [data-theme="dark"] header, [data-theme="dark"] section, [data-theme="dark"] .prototype-preview { background: #1b2536; border-color: #35445a; }
     [data-theme="dark"] .brand-mark { color: #9eb9ff; }
     [data-theme="dark"] .brand-mark-cutout { stroke: #1b2536; }
+    [data-theme="dark"] .product-identity-lockup { color: #e8edf7; }
     [data-theme="dark"] .header-controls { background: #111a29; border-color: #43536b; }
     [data-theme="dark"] .language-switch button, [data-theme="dark"] .theme-toggle { color: #d3dded; }
     [data-theme="dark"] .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
@@ -369,6 +376,16 @@
           <figcaption data-en="Sample summary · fictional data">Przykładowe podsumowanie · fikcyjne dane</figcaption>
         </figure>
       </div>
+      <div class="persona product-identity">
+        <div class="product-identity-lockup">
+          <img src="logo-mark.svg" alt="" width="36" height="36">
+          <span data-en="Agile Health Check">Agile Health Check</span>
+        </div>
+        <div class="product-identity-copy">
+          <h3 data-en="Meaning of the mark">Znaczenie znaku</h3>
+          <p data-en="The mark refers to a continuous improvement loop. Its three segments represent looking at how the team works, discussing what it learns, and choosing improvements. The open form emphasizes that Agile Health Check supports reflection rather than assessing or diagnosing a team.">Znak nawiązuje do pętli ciągłego doskonalenia. Trzy segmenty symbolizują przyjrzenie się sposobowi pracy, rozmowę o wnioskach i wybór usprawnień. Otwarta forma podkreśla, że Agile Health Check wspiera refleksję, a nie ocenę czy diagnozę zespołu.</p>
+        </div>
+      </div>
       <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener" data-en="Open the prototype">Otwórz prototyp</a>
       <div class="persona feedback">
         <h3 data-en="Feedback on the prototype">Opinie o prototypie</h3>
@@ -431,8 +448,9 @@
         <ul>
           <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong data-en="Product direction:">Kierunek produktu:</strong> <span data-en="I considered the needs of teams and managers, as well as the value of cross-team conversations.">uwzględniłem potrzeby zespołów i menedżerów oraz rozmowę ponad zespołami.</span></span></li>
           <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong data-en="First version scope:">Zakres pierwszej wersji:</strong> <span data-en="I chose a Lean prototype with a fictional summary and no collection of real responses.">wybrałem prototyp Lean z fikcyjnym podsumowaniem, bez zbierania prawdziwych odpowiedzi.</span></span></li>
+          <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong data-en="Visual identity:">Identyfikacja wizualna:</strong> <span data-en="I chose a continuous improvement loop instead of medical imagery to emphasize reflection and improvement rather than diagnosing a team.">wybrałem pętlę ciągłego doskonalenia zamiast motywów medycznych, aby podkreślić refleksję i usprawnienia, a nie diagnozowanie zespołu.</span></span></li>
           <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Encouraging participation:">Zachęcenie do udziału:</strong> <span data-en="Based on a manager's feedback, I included communication with senior managers to strengthen the message encouraging people to take part in the survey.">na podstawie opinii menedżera zadbałem o komunikację z menedżerem wyższego szczebla, aby wzmocnić przekaz zachęcający do udziału w ankiecie.</span></span></li>
-          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Next decisions:">Dalsze decyzje:</strong> <span data-en="Before expanding the product, I plan to test the prototype with potential users.">przed rozbudową produktu planuję sprawdzić prototyp z potencjalnymi użytkownikami.</span></span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Next step:">Następny krok:</strong> <span data-en="Before expanding the product, I plan to test the prototype with potential users.">przed rozbudową produktu planuję sprawdzić prototyp z potencjalnymi użytkownikami.</span></span></li>
         </ul>
       </div>
       <p data-en="AI support does not replace consultation with real users.">Wsparcie AI nie zastępuje konsultacji z prawdziwymi użytkownikami.</p>
