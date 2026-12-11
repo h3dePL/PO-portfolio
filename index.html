@@ -361,11 +361,11 @@
       <p data-en="For a survey in a specific organization, I would consult people responsible for Agile practices to account for the teams' context and the company's ways of working.">W przypadku badania dla konkretnej organizacji skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
       <div class="prototype-previews">
         <figure class="prototype-preview">
-          <img src="prototype-preview-survey.png" alt="Podgląd ankiety Lean" data-en-alt="Lean survey preview" loading="lazy" decoding="async">
+          <img src="prototype-preview-survey.png" data-light-src="prototype-preview-survey.png" data-dark-src="prototype-preview-survey-dark.png" alt="Podgląd ankiety Lean" data-en-alt="Lean survey preview" loading="lazy" decoding="async">
           <figcaption data-en="Lean survey">Ankieta Lean</figcaption>
         </figure>
         <figure class="prototype-preview">
-          <img src="prototype-preview-summary.png" alt="Podgląd przykładowego podsumowania z fikcyjnymi danymi" data-en-alt="Sample summary preview with fictional data" loading="lazy" decoding="async">
+          <img src="prototype-preview-summary.png" data-light-src="prototype-preview-summary.png" data-dark-src="prototype-preview-summary-dark.png" alt="Podgląd przykładowego podsumowania z fikcyjnymi danymi" data-en-alt="Sample summary preview with fictional data" loading="lazy" decoding="async">
           <figcaption data-en="Sample summary · fictional data">Przykładowe podsumowanie · fikcyjne dane</figcaption>
         </figure>
       </div>
@@ -481,6 +481,9 @@
 
     function setTheme(theme) {
       document.documentElement.dataset.theme = theme;
+      document.querySelectorAll('.prototype-preview img[data-light-src]').forEach(image => {
+        image.src = theme === 'dark' ? image.dataset.darkSrc : image.dataset.lightSrc;
+      });
       updateThemeLabel();
     }
 
