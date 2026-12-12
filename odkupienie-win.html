@@ -83,7 +83,7 @@
     .product-decisions ul { display: grid; gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; }
     .product-decisions li { display: flex; align-items: center; gap: 12px; color: #536177; font-size: 14px; }
     .product-decisions li + li { margin-top: 0; }
-    .product-decisions img { flex: 0 0 48px; width: 48px; height: 48px; margin: 0; object-fit: contain; }
+    .product-decisions img { flex: 0 0 48px; width: 48px; height: 48px; margin: 0; overflow: hidden; object-fit: cover; border-radius: 12px; }
     .roadmap-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
     .roadmap-wrap:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     .roadmap-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 14px; text-align: left; }
@@ -101,7 +101,7 @@
     .note { color: #647187; font-size: 13px; }
     .product-identity { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); align-items: center; gap: 16px; margin: 16px 0 0; }
     .product-identity-lockup { display: flex; align-items: center; gap: 8px; color: #172033; font-size: 15px; font-weight: 700; letter-spacing: -.03em; line-height: 1; white-space: nowrap; }
-    .product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; border-radius: 8px; }
+    .product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; }
     a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     .back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 1; display: grid; width: 44px; height: 44px; place-items: center; border-radius: 50%; background: #2457d6; color: #fff; box-shadow: 0 4px 12px #17203333; }
     .back-to-top[hidden] { display: none; }
