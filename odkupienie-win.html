@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Cygan — Product &amp; Delivery Manager · Odkupienie Win</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      if (localStorage.getItem('language') === 'en') document.documentElement.lang = 'en';
+    } catch (error) {
+      console.warn('Unable to load preferences:', error);
+    }
+  </script>
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f5f7fb; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; line-height: 1.6; }
+    header { background: #fff; border-bottom: 1px solid #e3e8f0; }
+    .header-inner { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, auto) minmax(130px, 1fr); align-items: center; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
+    .header-inner > a { justify-self: start; }
+    .brand-mark { display: block; width: 56px; height: 56px; color: #2457d6; }
+    .author { color: #536177; font-size: 14px; font-weight: 600; text-align: center; }
+    .header-controls { display: flex; justify-self: end; gap: 4px; padding: 3px; border: 1px solid #e3e8f0; border-radius: 999px; background: #f8faff; }
+    .language-switch { display: flex; gap: 4px; }
+    .language-switch button, .theme-toggle { display: grid; place-items: center; padding: 5px 10px; border: 0; border-radius: 999px; background: transparent; color: #536177; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
+    .theme-toggle svg { width: 16px; height: 16px; }
+    .theme-icon-sun, [data-theme="dark"] .theme-icon-moon { display: none; }
+    [data-theme="dark"] .theme-icon-sun { display: block; }
+    .page-layout { display: flex; align-items: flex-start; gap: 32px; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    main { flex: 1; min-width: 0; max-width: 1024px; margin: 0 auto; padding: 56px 0 72px; }
+    .back-to-projects { display: inline-block; margin-bottom: 24px; color: #2457d6; font-size: 14px; font-weight: 600; text-decoration: none; }
+    .back-to-projects:hover { text-decoration: underline; }
+    .eyebrow { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
+    .intro { max-width: 700px; margin: 0; color: #536177; }
+    .phase-heading { margin: 32px 0 0; padding-top: 14px; border-top: 1px solid #dfe5ef; }
+    .phase-heading h2 { margin: 0; color: #2457d6; font-size: clamp(22px, 2.1vw, 26px); letter-spacing: -.02em; }
+    .section-nav { position: sticky; top: 24px; flex: 0 0 200px; max-height: calc(100vh - 48px); margin-top: 56px; overflow-y: auto; }
+    .section-nav-title { margin: 0 0 12px; color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .section-nav ol { position: relative; display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+    .section-nav ol::before { content: ""; position: absolute; top: 18px; bottom: 18px; left: 15px; border-left: 1px solid #b8c4da; }
+    .nav-group { position: relative; margin: 10px 0 2px; padding: 2px; background: #f5f7fb; color: #647187; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .nav-group:first-child { margin-top: 0; }
+    .section-nav a { position: relative; display: flex; align-items: center; gap: 10px; padding: 4px 2px; color: #536177; font-size: 13px; font-weight: 600; line-height: 1.3; text-decoration: none; }
+    .section-nav a:hover { color: #2457d6; }
+    .nav-number { display: grid; flex: 0 0 28px; width: 28px; height: 28px; place-items: center; border: 1px solid #b8c4da; border-radius: 50%; background: #fff; color: #2457d6; font-size: 12px; }
+    .mobile-nav { display: none; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
+    .mobile-nav a { padding: 7px 12px; border: 1px solid #e3e8f0; border-radius: 999px; background: #fff; color: #2457d6; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .mobile-nav-group { flex: 0 0 100%; margin-top: 8px; color: #647187; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    section { margin-top: 20px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; scroll-margin-top: 16px; }
+    .section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+    section h2 { margin: 4px 0 10px; font-size: clamp(20px, 1.8vw, 22px); letter-spacing: -.02em; }
+    section p, section li { color: #536177; }
+    section p { margin: 0 0 12px; }
+    section p:last-child { margin-bottom: 0; }
+    section ul { margin: 12px 0; padding-left: 20px; }
+    section li + li { margin-top: 8px; }
+    .audiences, .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+    .detail-card { min-width: 0; padding: 16px; border: 1px solid #dfe5ef; border-radius: 8px; }
+    .audiences img { display: block; width: min(100%, 150px); height: auto; margin: 0 auto 12px; border-radius: 12px; }
+    .detail-card h3 { margin: 0 0 8px; font-size: 16px; line-height: 1.3; }
+    .detail-card p { margin: 0; font-size: 14px; }
+    .metric-main { grid-column: 1 / -1; }
+    .delivery-example-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; margin-top: 20px; }
+    .delivery-example-grid p { margin: 0; }
+    .delivery-example-grid strong { display: block; margin-bottom: 4px; color: #2457d6; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+    .backlog-list { display: grid; gap: 8px; margin: 16px 0; padding: 0; list-style: none; }
+    .backlog-item { border: 1px solid #dfe5ef; border-radius: 8px; }
+    .backlog-item + .backlog-item { margin-top: 0; }
+    .backlog-item summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; cursor: pointer; list-style: none; }
+    .backlog-item summary::-webkit-details-marker { display: none; }
+    .backlog-item summary::after { content: ""; flex: 0 0 7px; height: 7px; margin-right: 3px; border-right: 2px solid #2457d6; border-bottom: 2px solid #2457d6; transform: rotate(45deg); }
+    .backlog-item details[open] summary::after { transform: rotate(225deg); }
+    .backlog-item summary:focus-visible { outline: 2px solid #2457d6; outline-offset: -2px; border-radius: 8px; }
+    .backlog-status { display: block; color: #2457d6; font-size: 12px; font-weight: 700; }
+    .backlog-title { display: block; margin-top: 2px; color: #172033; font-size: 16px; line-height: 1.3; }
+    .backlog-item p { margin: 0; padding: 0 16px 16px; font-size: 14px; }
+    .product-decisions { margin: 16px 0; }
+    .product-decisions ul { display: grid; gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; }
+    .product-decisions li { display: flex; align-items: center; gap: 12px; color: #536177; font-size: 14px; }
+    .product-decisions li + li { margin-top: 0; }
+    .product-decisions img { flex: 0 0 48px; width: 48px; height: 48px; margin: 0; object-fit: contain; }
+    .roadmap-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
+    .roadmap-wrap:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
+    .roadmap-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 14px; text-align: left; }
+    .roadmap-table th, .roadmap-table td { width: 27%; padding: 14px; border-right: 1px solid #dfe5ef; border-bottom: 1px solid #dfe5ef; vertical-align: top; }
+    .roadmap-table th:first-child { width: 19%; }
+    .roadmap-table tr > :last-child { border-right: 0; }
+    .roadmap-table tbody tr:last-child > * { border-bottom: 0; }
+    .roadmap-table thead th { background: #eef3ff; color: #2457d6; }
+    .roadmap-table tbody th { background: #f8faff; color: #172033; }
+    .roadmap-table td { color: #536177; }
+    .mockups { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 12px; margin: 18px 0 12px; }
+    .mockup { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #dfe5ef; border-radius: 10px; background: #fff; }
+    .mockup img { display: block; width: 100%; height: auto; }
+    .mockup figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
+    .note { color: #647187; font-size: 13px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
+    .back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 1; display: grid; width: 44px; height: 44px; place-items: center; border-radius: 50%; background: #2457d6; color: #fff; box-shadow: 0 4px 12px #17203333; }
+    .back-to-top[hidden] { display: none; }
+    .back-to-top:hover { background: #1d49b5; }
+    .back-to-top svg { width: 20px; height: 20px; }
+    footer { max-width: 1024px; margin: 0 auto; padding: 24px; border-top: 1px solid #e3e8f0; color: #647187; font-size: 13px; text-align: center; }
+    :root[data-theme="dark"] { color-scheme: dark; color: #e8edf7; background: #101725; }
+    [data-theme="dark"] header, [data-theme="dark"] section, [data-theme="dark"] .mockup { background: #1b2536; border-color: #35445a; }
+    [data-theme="dark"] .brand-mark { color: #9eb9ff; }
+    [data-theme="dark"] .brand-mark-cutout { stroke: #1b2536; }
+    [data-theme="dark"] .header-controls { background: #111a29; border-color: #43536b; }
+    [data-theme="dark"] .language-switch button, [data-theme="dark"] .theme-toggle { color: #d3dded; }
+    [data-theme="dark"] .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
+    [data-theme="dark"] .author, [data-theme="dark"] .intro, [data-theme="dark"] section p, [data-theme="dark"] section li, [data-theme="dark"] .mockup figcaption, [data-theme="dark"] .section-nav a { color: #c1ccdc; }
+    [data-theme="dark"] .section-nav-title, [data-theme="dark"] .nav-group, [data-theme="dark"] .mobile-nav-group, [data-theme="dark"] footer { color: #aab9cf; }
+    [data-theme="dark"] .nav-group { background: #101725; }
+    [data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number { color: #a9c1ff; }
+    [data-theme="dark"] .phase-heading, [data-theme="dark"] .detail-card, [data-theme="dark"] .backlog-item, [data-theme="dark"] footer { border-color: #43536b; }
+    [data-theme="dark"] .delivery-example-grid strong, [data-theme="dark"] .backlog-status { color: #a9c1ff; }
+    [data-theme="dark"] .backlog-title { color: #eef3fb; }
+    [data-theme="dark"] .backlog-item summary::after { border-color: #a9c1ff; }
+    [data-theme="dark"] .backlog-item summary:focus-visible { outline-color: #b6cbff; }
+    [data-theme="dark"] .roadmap-wrap, [data-theme="dark"] .roadmap-table th, [data-theme="dark"] .roadmap-table td { border-color: #43536b; }
+    [data-theme="dark"] .roadmap-table thead th { background: #293d5c; color: #b6cbff; }
+    [data-theme="dark"] .roadmap-table tbody th { background: #253247; color: #e8edf7; }
+    [data-theme="dark"] .roadmap-table td { color: #c1ccdc; }
+    [data-theme="dark"] .roadmap-wrap:focus-visible { outline-color: #b6cbff; }
+    [data-theme="dark"] .nav-number, [data-theme="dark"] .mobile-nav a { background: #1b2536; border-color: #52647e; color: #b6cbff; }
+    [data-theme="dark"] a:not(.back-to-top) { color: #b6cbff; }
+    [data-theme="dark"] a:focus-visible, [data-theme="dark"] button:focus-visible { outline-color: #b6cbff; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (max-width: 900px) {
+      .page-layout { display: block; padding: 0 24px; }
+      .section-nav { display: none; }
+      .mobile-nav { display: flex; }
+    }
+    @media (max-width: 700px) {
+      .header-inner { grid-template-columns: 1fr 1fr; }
+      .author { grid-column: 1 / -1; grid-row: 2; }
+      .page-layout { padding: 0 16px; }
+      main { padding: 40px 0; }
+      section { padding: 20px; }
+      .audiences, .metrics-grid, .delivery-example-grid, .mockups { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="header-inner">
+      <a href="index.html" aria-label="Adam Cygan — Case studies">
+        <svg class="brand-mark" viewBox="-8 -3 140 118" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M0 104 48 5 96 104 M19 70h58"/>
+          <path class="brand-mark-cutout" d="M124 27c-9-10-20-14-33-14-25 0-43 20-43 46s18 46 43 46c13 0 24-4 33-14" stroke="#fff" stroke-width="15"/>
+          <path d="M124 27c-9-10-20-14-33-14-25 0-43 20-43 46s18 46 43 46c13 0 24-4 33-14"/>
+        </svg>
+      </a>
+      <span class="author">Adam Cygan · Product &amp; Delivery Manager</span>
+      <div class="header-controls">
+        <div class="language-switch" role="group" aria-label="Język strony">
+          <button type="button" data-language="pl" aria-pressed="true">PL</button>
+          <button type="button" data-language="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Włącz ciemny motyw" title="Włącz ciemny motyw">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M19.07 4.93l-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="page-layout">
+    <nav class="section-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
+      <p class="section-nav-title" data-en="In this case study">W tym case study</p>
+      <ol>
+        <li class="nav-group">Discovery</li>
+        <li><a href="#szansa"><span class="nav-number" aria-hidden="true">1</span><span data-en="Opportunity and audience">Szansa i odbiorcy</span></a></li>
+        <li><a href="#wizja"><span class="nav-number" aria-hidden="true">2</span><span data-en="Product vision">Wizja produktu</span></a></li>
+        <li><a href="#rozmowy"><span class="nav-number" aria-hidden="true">3</span><span data-en="User conversations">Rozmowy z użytkownikami</span></a></li>
+        <li><a href="#metryki"><span class="nav-number" aria-hidden="true">4</span><span data-en="Success metrics">Wskaźniki sukcesu</span></a></li>
+        <li class="nav-group">Delivery</li>
+        <li><a href="#stakeholderzy"><span class="nav-number" aria-hidden="true">5</span><span data-en="Stakeholder management">Zarządzanie interesariuszami</span></a></li>
+        <li><a href="#rola"><span class="nav-number" aria-hidden="true">6</span><span data-en="My role and the team">Moja rola i zespół</span></a></li>
+        <li><a href="#decyzje"><span class="nav-number" aria-hidden="true">7</span><span data-en="Backlog and priorities">Backlog i priorytety</span></a></li>
+        <li><a href="#makiety"><span class="nav-number" aria-hidden="true">8</span><span data-en="Design mockups">Makiety</span></a></li>
+        <li><a href="#roadmapa"><span class="nav-number" aria-hidden="true">9</span>Roadmap</a></li>
+        <li><a href="#moje-decyzje"><span class="nav-number" aria-hidden="true">10</span><span data-en="My product decisions">Moje decyzje produktowe</span></a></li>
+      </ol>
+    </nav>
+    <main>
+      <a class="back-to-projects" href="index.html" data-en="← All case studies">← Wszystkie case studies</a>
+      <div class="eyebrow">Case study · Product &amp; Delivery</div>
+      <h1>Odkupienie Win</h1>
+      <p class="intro" data-en="A sales support product for hospitality staff and managers. This case study describes the opportunity, my decisions, and the development of a web MVP that was not released to production.">Produkt wspierający sprzedaż dla pracowników i menedżerów gastronomii. Opisuję szansę, moje decyzje i powstanie webowego MVP, które nie zostało wdrożone produkcyjnie.</p>
+
+      <nav class="mobile-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
+        <span class="mobile-nav-group">Discovery</span>
+        <a href="#szansa" data-en="Opportunity and audience">Szansa i odbiorcy</a>
+        <a href="#wizja" data-en="Product vision">Wizja produktu</a>
+        <a href="#rozmowy" data-en="User conversations">Rozmowy z użytkownikami</a>
+        <a href="#metryki" data-en="Success metrics">Wskaźniki sukcesu</a>
+        <span class="mobile-nav-group">Delivery</span>
+        <a href="#stakeholderzy" data-en="Stakeholder management">Zarządzanie interesariuszami</a>
+        <a href="#rola" data-en="My role and the team">Moja rola i zespół</a>
+        <a href="#decyzje" data-en="Backlog and priorities">Backlog i priorytety</a>
+        <a href="#makiety" data-en="Design mockups">Makiety</a>
+        <a href="#roadmapa">Roadmap</a>
+        <a href="#moje-decyzje" data-en="My product decisions">Moje decyzje produktowe</a>
+      </nav>
+
+      <div class="phase-heading"><h2>Discovery</h2></div>
+      <section id="szansa">
+        <div class="section-number">1</div>
+        <h2 data-en="Opportunity and audience">Szansa i odbiorcy</h2>
+        <p data-en="The idea came from stakeholders interested in technology and the hospitality sector. By combining their idea with my IT experience, we began developing a product at the technology startup Mekgroup.">Pomysł powstał wśród interesariuszy zainteresowanych technologią i branżą gastronomiczną. Łącząc ich pomysł z moim doświadczeniem w IT, rozpoczęliśmy pracę nad produktem w startupie technologicznym Mekgroup.</p>
+        <p data-en="We saw an opportunity to stimulate sales, for example by helping staff recommend selected wines, including those with a shorter shelf life.">Dostrzegliśmy szansę na stymulowanie sprzedaży, np. przez wspieranie personelu w polecaniu wybranych win, także tych z krótszym terminem przydatności.</p>
+        <div class="audiences">
+          <div class="detail-card">
+            <img src="ow-persona-kelner.png" alt="" width="450" height="450">
+            <h3 data-en="Waiters and sommeliers">Kelnerzy i sommelierzy</h3>
+            <p data-en="They could see their earned commission and use information about selected products when serving customers.">Mogliby widzieć wypracowaną prowizję i korzystać z informacji o wybranych produktach podczas obsługi gości.</p>
+          </div>
+          <div class="detail-card">
+            <img src="ow-persona-wlasciciel.png" alt="" width="450" height="450">
+            <h3 data-en="Restaurant owners and managers">Właściciele i menedżerowie restauracji</h3>
+            <p data-en="They could use a web panel to manage the solution and review sales information.">Mogliby korzystać z panelu webowego do zarządzania rozwiązaniem i przeglądania informacji o sprzedaży.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="wizja">
+        <div class="section-number">2</div>
+        <h2 data-en="Product vision">Wizja produktu</h2>
+        <p data-en="The product was intended to support sales and motivate staff by making earned commission visible and suggesting products to recommend to customers.">Produkt miał wspierać sprzedaż i motywować personel, pokazując wypracowaną prowizję oraz podpowiadając produkty, które można polecić gościom.</p>
+        <p><strong data-en="Product Goal:">Cel produktu:</strong> <span data-en="Support the sale of selected products and give staff visibility into their earned commission.">Wspierać sprzedaż wybranych produktów i zapewnić personelowi wgląd w wypracowaną prowizję.</span></p>
+        <p data-en="The planned solution combined a web management panel with a future mobile application. Integration with POS systems was intended to send sales data from restaurant bills to the database used by the application.">Planowane rozwiązanie łączyło webowy panel do zarządzania z późniejszą aplikacją mobilną. Integracja z systemami POS miała przekazywać dane o pozycjach na rachunkach do bazy wykorzystywanej przez aplikację.</p>
+        <p data-en="POS integration was planned but was not completed.">Integracja z POS była planowana, ale nie została zrealizowana.</p>
+      </section>
+
+      <section id="rozmowy">
+        <div class="section-number">3</div>
+        <h2 data-en="User conversations">Rozmowy z użytkownikami</h2>
+        <p data-en="During development, we discussed requirements and desired outcomes with waiters and sommeliers employed by the parent company. They were both stakeholders and potential users; professional sommeliers were among them.">Podczas pracy rozmawialiśmy o wymaganiach i oczekiwanych rezultatach z kelnerami oraz sommelierami zatrudnionymi w spółce matce. Byli jednocześnie interesariuszami i potencjalnymi użytkownikami; wśród nich byli profesjonalni sommelierzy.</p>
+        <p data-en="Readability was one of the desired outcomes. Participants described the visual design as clear, simple, and readable. This conversational feedback does not constitute a formal usability test.">Czytelność była jednym z oczekiwanych rezultatów. Rozmówcy ocenili wygląd makiet jako przejrzysty, prosty i czytelny. Ta informacja zwrotna z rozmów nie stanowi formalnego testu użyteczności.</p>
+        <p data-en="Their feedback led to changes in the design, including font sizes and the appearance of reports.">Na podstawie ich opinii zmieniliśmy wygląd makiet, w tym wielkość czcionek i sposób prezentacji raportów.</p>
+      </section>
+
+      <section id="metryki">
+        <div class="section-number">4</div>
+        <h2 data-en="Success metrics">Wskaźniki sukcesu</h2>
+        <div class="metrics-grid">
+          <div class="detail-card metric-main">
+            <h3 data-en="Intended measures">Planowane kierunki pomiaru</h3>
+            <p data-en="Growth in financial results and the flow of sales of selected products.">Wzrost wyników finansowych oraz płynność sprzedaży wybranych produktów.</p>
+          </div>
+          <div class="detail-card">
+            <h3 data-en="Example">Przykład</h3>
+            <p data-en="A manager could check how many units of a particular wine were sold in a week.">Menedżer mógłby sprawdzić, ile sztuk konkretnego wina sprzedano w ciągu tygodnia.</p>
+          </div>
+          <div class="detail-card">
+            <h3 data-en="Measurement details">Szczegóły pomiaru</h3>
+            <p data-en="The precise calculation, measurement period and success thresholds are not specified here.">Nie określam tutaj dokładnego sposobu obliczania, okresu pomiaru ani progów sukcesu.</p>
+          </div>
+        </div>
+        <p data-en="These were intended measures, not results from a production release.">Były to planowane kierunki pomiaru, a nie wyniki z wdrożenia produkcyjnego.</p>
+      </section>
+
+      <div class="phase-heading"><h2>Delivery</h2></div>
+      <section id="stakeholderzy">
+        <div class="section-number">5</div>
+        <h2 data-en="Stakeholder management">Zarządzanie interesariuszami</h2>
+        <div class="delivery-example-grid">
+          <p><strong data-en="Investors">Inwestorzy</strong> <span data-en="They wanted quick access to financial results after signing in and raised questions about fiscal requirements.">Chcieli po zalogowaniu szybko zobaczyć wyniki finansowe; zwracali też uwagę na kwestie fiskalne.</span></p>
+          <p><strong data-en="Sommeliers">Sommelierzy</strong> <span data-en="Readability mattered: they wanted to see at a glance what they had earned and which wine to recommend.">Zależało im na czytelności: chcieli szybko sprawdzić, ile zarobili i jakie wino polecić.</span></p>
+          <p><strong data-en="Different expectations">Różne oczekiwania</strong> <span data-en="Investors wanted something they could interact with quickly, while users expected the final visual design.">Inwestorzy chcieli szybko otrzymać wersję, którą można przeklikać, a użytkownicy oczekiwali docelowego wyglądu.</span></p>
+          <p><strong data-en="My action">Moje działanie</strong> <span data-en="I considered their feedback when deciding the scope of the first version.">Ich opinie uwzględniłem przy podejmowaniu decyzji o zakresie pierwszej wersji.</span></p>
+        </div>
+      </section>
+
+      <section id="rola">
+        <div class="section-number">6</div>
+        <h2 data-en="My role and the team">Moja rola i zespół</h2>
+        <p data-en="In my management role, I worked with two full-stack developers and stakeholders, including investors and sommeliers.">W mojej roli managerskiej współpracowałem z dwoma full-stack developerami i interesariuszami, w tym inwestorami oraz sommelierami.</p>
+        <ul>
+          <li data-en="I defined the product value and built the product backlog.">Określiłem wartość produktu i zbudowałem backlog.</li>
+          <li data-en="I recruited the development team.">Zrekrutowałem zespół developerski.</li>
+          <li data-en="I prepared the full investment cost estimate, covering the office, personnel and work tools, including equipment and software licences.">Przygotowałem pełny kosztorys inwestycyjny obejmujący biuro, personel oraz narzędzia do pracy, w tym sprzęt i licencje.</li>
+          <li data-en="I prepared mobile and web mockups that helped the team begin work.">Przygotowałem makiety aplikacji mobilnej i webowej, które pomogły zespołowi rozpocząć pracę.</li>
+          <li data-en="I introduced Scrum, adapting the way of working to stakeholder expectations.">Wprowadziłem Scrum, dostosowując sposób pracy do oczekiwań interesariuszy.</li>
+        </ul>
+        <p data-en="We used planning to agree on a goal and scope, reviewed the work and its findings, and held retrospectives.">Planowaliśmy pracę, ustalając cel i zakres, podczas review omawialiśmy pracę oraz wnioski, a następnie prowadziliśmy retrospektywę.</p>
+      </section>
+
+      <section id="decyzje">
+        <div class="section-number">7</div>
+        <h2 data-en="Backlog and priorities">Backlog i priorytety</h2>
+        <p data-en="I built the product backlog. The web MVP covered the functions shown in the web mockups.">Zbudowałem backlog produktu. Webowe MVP obejmowało funkcje przedstawione na makietach webowych.</p>
+        <ul class="backlog-list">
+          <li class="backlog-item">
+            <details open>
+              <summary><span><span class="backlog-status" data-en="Initial priority">Początkowy priorytet</span><strong class="backlog-title" data-en="Home page and login">Strona główna i logowanie</strong></span></summary>
+              <p data-en="We agreed to begin with the home page and login. The sprint backlog reflected these priorities established earlier in the product backlog.">Ustaliliśmy, że zaczniemy od strony głównej i logowania. Backlog sprintu odzwierciedlał te priorytety ustalone wcześniej w backlogu produktu.</p>
+            </details>
+          </li>
+          <li class="backlog-item">
+            <details>
+              <summary><span><span class="backlog-status" data-en="Analysis during development">Analiza w toku prac</span><strong class="backlog-title" data-en="POS and fiscal requirements">POS i wymagania fiskalne</strong></span></summary>
+              <p data-en="As work progressed, we learned more about POS integration and fiscal requirements to prepare for a legally compliant product. The backlog included these topics alongside development work; this case study does not claim that fiscal questions were resolved.">W miarę postępu prac pogłębialiśmy wiedzę o integracji z POS i wymaganiach fiskalnych, aby przygotować produkt zgodny z przepisami. Backlog obejmował te zagadnienia obok prac programistycznych; nie przedstawiam kwestii fiskalnych jako rozwiązanych.</p>
+            </details>
+          </li>
+          <li class="backlog-item">
+            <details>
+              <summary><span><span class="backlog-status" data-en="Planned">Planowane</span><strong class="backlog-title" data-en="Online store integration">Integracja ze sklepem internetowym</strong></span></summary>
+              <p data-en="We planned an integration with the online store's product data through the store provider's API.">Planowaliśmy integrację z danymi produktów sklepu internetowego przez API dostawcy sklepu.</p>
+            </details>
+          </li>
+          <li class="backlog-item">
+            <details>
+              <summary><span><span class="backlog-status" data-en="Discussed">Rozważane</span><strong class="backlog-title" data-en="Smartwatches">Smartwatche</strong></span></summary>
+              <p data-en="We discussed smartwatches as a possible direction, not a delivered feature.">Rozmawialiśmy o smartwatchach jako możliwym kierunku, a nie zrealizowanej funkcjonalności.</p>
+            </details>
+          </li>
+        </ul>
+        <p data-en="The place of the online store integration and the smartwatch idea in the roadmap sequence is not specified here.">Miejsca integracji ze sklepem i pomysłu smartwatchy w kolejności na roadmapie tu nie określam.</p>
+      </section>
+
+      <section id="makiety">
+        <div class="section-number">8</div>
+        <h2 data-en="Design mockups">Makiety</h2>
+        <p data-en="I prepared these web and mobile screen mockups in Adobe XD. They show the product concept, not a production release; the figures shown are examples.">Przygotowałem te makiety ekranów webowych i mobilnych w Adobe XD. Pokazują koncepcję produktu, nie wersję produkcyjną; widoczne liczby są przykładowe.</p>
+        <p data-en="The team also created a logo and visual identity for the application.">Dla aplikacji powstały również logo i identyfikacja wizualna.</p>
+        <div class="mockups">
+          <figure class="mockup">
+            <a href="owapp-dashboard-web.png" target="_blank" rel="noopener" aria-label="Otwórz makietę panelu webowego w nowej karcie" data-en-aria-label="Open the web dashboard mockup in a new tab"><img src="owapp-dashboard-web.png" alt="Makieta webowego dashboardu z przykładową sprzedażą, prowizją i wykresem" data-en-alt="Web dashboard mockup with sample sales, commission, and chart" loading="lazy"></a>
+            <figcaption data-en="Web dashboard · design mockup">Dashboard webowy · makieta</figcaption>
+          </figure>
+          <figure class="mockup">
+            <a href="owapp-dashboard-mobile.png" target="_blank" rel="noopener" aria-label="Otwórz fragment makiety mobilnej w nowej karcie" data-en-aria-label="Open the mobile mockup excerpt in a new tab"><img src="owapp-dashboard-mobile.png" alt="Fragment makiety mobilnego dashboardu z przykładową sprzedażą i prowizją" data-en-alt="Mobile dashboard mockup excerpt with sample sales and commission" loading="lazy"></a>
+            <figcaption data-en="Mobile dashboard · mockup excerpt">Dashboard mobilny · fragment makiety</figcaption>
+          </figure>
+        </div>
+        <p class="note" data-en="The mobile preview is cropped to exclude supplier logos.">Podgląd mobilny został przycięty, aby nie pokazywać logotypów dostawców.</p>
+      </section>
+
+      <section id="roadmapa">
+        <div class="section-number">9</div>
+        <h2>Roadmap</h2>
+        <p data-en="A goal-oriented view of the planned sequence before product development stopped. The stage goals describe the intended scope, not measured outcomes.">Mapa zorientowana na cele pokazuje planowaną kolejność przed zatrzymaniem rozwoju produktu. Cele etapów opisują zamierzony zakres, nie zmierzone efekty.</p>
+        <p class="note" data-en="On smaller screens, scroll horizontally to see all stages.">Na mniejszych ekranach przewiń tabelę w poziomie, aby zobaczyć wszystkie etapy.</p>
+        <div class="roadmap-wrap" role="region" aria-label="Mapa drogowa produktu" data-en-aria-label="Product roadmap" tabindex="0">
+          <table class="roadmap-table">
+            <thead>
+              <tr>
+                <th scope="col" data-en="Stage">Etap</th>
+                <th scope="col" data-en="1 · Web MVP">1 · Webowe MVP</th>
+                <th scope="col" data-en="2 · POS integration">2 · Integracja z POS</th>
+                <th scope="col" data-en="3 · Smartphone application">3 · Aplikacja na smartfony</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-en="Goal">Cel</th>
+                <td data-en="Enable investors to interact with an initial version of the product.">Umożliwić inwestorom korzystanie z pierwszej wersji produktu.</td>
+                <td data-en="Enable the product to use POS sales data.">Umożliwić wykorzystanie danych sprzedaży z POS w produkcie.</td>
+                <td data-en="Give staff access to commission information on smartphones.">Zapewnić personelowi wgląd w prowizję na smartfonie.</td>
+              </tr>
+              <tr>
+                <th scope="row" data-en="Key functions">Kluczowe funkcje</th>
+                <td data-en="Home page, login and web dashboard with a simpler visual implementation.">Strona główna, logowanie i panel webowy z prostszą implementacją wizualną.</td>
+                <td data-en="Transfer receipt item data to the database used by the application.">Przekazywanie danych o pozycjach na rachunkach do bazy wykorzystywanej przez aplikację.</td>
+                <td data-en="A mobile dashboard was designed as a mockup.">Przygotowano makietę mobilnego dashboardu.</td>
+              </tr>
+              <tr>
+                <th scope="row" data-en="Status">Status</th>
+                <td data-en="Created; not released to production.">Powstało; bez wdrożenia produkcyjnego.</td>
+                <td data-en="Planned; not completed.">Planowana; niezrealizowana.</td>
+                <td data-en="Planned; not released.">Planowana; niewdrożona.</td>
+              </tr>
+              <tr>
+                <th scope="row" data-en="Success metrics">Wskaźniki sukcesu</th>
+                <td colspan="3" data-en="For the product overall: growth in financial results and sales of selected products, such as the number of units of a wine sold in a week. These were intended measures, not results or stage-specific targets.">Dla całego produktu: wzrost wyników finansowych i sprzedaż wybranych produktów, np. liczba sztuk wina sprzedanych w tygodniu. To planowane kierunki pomiaru, nie wyniki ani cele przypisane do etapów.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-en="Product development was stopped by the COVID-19 pandemic; funding came from the hospitality industry.">Rozwój produktu został zatrzymany przez pandemię COVID-19, finansowanie pochodziło z branży gastronomicznej.</p>
+      </section>
+
+      <section id="moje-decyzje">
+        <div class="section-number">10</div>
+        <h2 data-en="My product decisions">Moje decyzje produktowe</h2>
+        <div class="product-decisions">
+          <ul>
+            <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong data-en="Web first:">Najpierw wersja webowa:</strong> <span data-en="We chose a web MVP first because the developers had more experience with web development. It offered a faster route to delivering value and reduced the risk of needing to learn and experiment with mobile development at the start.">wybraliśmy najpierw webowe MVP, ponieważ developerzy mieli większe doświadczenie w tworzeniu wersji webowych. Pozwalało to szybciej dostarczyć wartość i ograniczyć ryzyko związane z nauką oraz eksperymentowaniem z technologią mobilną na początku prac.</span></span></li>
+            <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong data-en="A simpler first implementation:">Prostsza pierwsza implementacja:</strong> <span data-en="After gathering stakeholder feedback, I chose standard elements for the MVP that could be implemented quickly, such as a simple chart. Closer implementation of the visual design was planned for later iterations.">po zebraniu opinii interesariuszy wybrałem do MVP standardowe elementy możliwe do szybkiego wdrożenia, np. prosty wykres. Dokładniejsze odwzorowanie docelowego wyglądu planowałem w kolejnych iteracjach.</span></span></li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <footer><span data-en="© 2026 Adam Cygan. All rights reserved.">© 2026 Adam Cygan. Wszelkie prawa zastrzeżone.</span></footer>
+  <a class="back-to-top" href="#top" aria-label="Wróć na górę strony" data-en-aria-label="Back to top" title="Wróć na górę strony" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+  <script>
+    const backToTop = document.querySelector('.back-to-top');
+    const languageButtons = document.querySelectorAll('[data-language]');
+    const themeToggle = document.querySelector('.theme-toggle');
+    const translatableElements = document.querySelectorAll('[data-en]');
+
+    function updateThemeLabel() {
+      const isDark = document.documentElement.dataset.theme === 'dark';
+      const isEnglish = document.documentElement.lang === 'en';
+      const label = isEnglish
+        ? (isDark ? 'Switch to light theme' : 'Switch to dark theme')
+        : (isDark ? 'Włącz jasny motyw' : 'Włącz ciemny motyw');
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.setAttribute('title', label);
+    }
+
+    function setLanguage(language) {
+      document.documentElement.lang = language;
+      translatableElements.forEach(element => {
+        if (!element.hasAttribute('data-pl')) element.dataset.pl = element.textContent;
+        element.textContent = language === 'en' ? element.dataset.en : element.dataset.pl;
+      });
+      document.querySelectorAll('[data-en-aria-label]').forEach(element => {
+        if (!element.hasAttribute('data-pl-aria-label')) element.dataset.plAriaLabel = element.getAttribute('aria-label');
+        element.setAttribute('aria-label', language === 'en' ? element.dataset.enAriaLabel : element.dataset.plAriaLabel);
+      });
+      document.querySelectorAll('[data-en-alt]').forEach(element => {
+        if (!element.hasAttribute('data-pl-alt')) element.dataset.plAlt = element.getAttribute('alt');
+        element.setAttribute('alt', language === 'en' ? element.dataset.enAlt : element.dataset.plAlt);
+      });
+      document.querySelector('.language-switch').setAttribute('aria-label', language === 'en' ? 'Page language' : 'Język strony');
+      languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+      backToTop.title = language === 'en' ? 'Back to top' : 'Wróć na górę strony';
+      updateThemeLabel();
+    }
+
+    setLanguage(document.documentElement.lang);
+    languageButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        setLanguage(button.dataset.language);
+        try {
+          localStorage.setItem('language', button.dataset.language);
+        } catch (error) {
+          console.warn('Unable to save language preference:', error);
+        }
+      });
+    });
+
+    themeToggle.addEventListener('click', () => {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = theme;
+      updateThemeLabel();
+      try {
+        localStorage.setItem('theme', theme);
+      } catch (error) {
+        console.warn('Unable to save theme preference:', error);
+      }
+    });
+
+    function updateBackToTop() {
+      backToTop.hidden = window.scrollY < 200;
+    }
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+  </script>
+</body>
+</html>
