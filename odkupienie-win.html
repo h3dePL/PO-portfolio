@@ -99,6 +99,9 @@
     .mockup img { display: block; width: 100%; height: auto; }
     .mockup figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
     .note { color: #647187; font-size: 13px; }
+    .product-identity { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); align-items: center; gap: 16px; margin: 16px 0 0; }
+    .product-identity-lockup { display: flex; align-items: center; gap: 8px; color: #172033; font-size: 15px; font-weight: 700; letter-spacing: -.03em; line-height: 1; white-space: nowrap; }
+    .product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; }
     a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     .back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 1; display: grid; width: 44px; height: 44px; place-items: center; border-radius: 50%; background: #2457d6; color: #fff; box-shadow: 0 4px 12px #17203333; }
     .back-to-top[hidden] { display: none; }
@@ -117,6 +120,7 @@
     [data-theme="dark"] .nav-group { background: #101725; }
     [data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number { color: #a9c1ff; }
     [data-theme="dark"] .phase-heading, [data-theme="dark"] .detail-card, [data-theme="dark"] .backlog-item, [data-theme="dark"] footer { border-color: #43536b; }
+    [data-theme="dark"] .product-identity-lockup { color: #e8edf7; }
     [data-theme="dark"] .delivery-example-grid strong, [data-theme="dark"] .backlog-status { color: #a9c1ff; }
     [data-theme="dark"] .backlog-title { color: #eef3fb; }
     [data-theme="dark"] .backlog-item summary::after { border-color: #a9c1ff; }
@@ -130,6 +134,7 @@
     [data-theme="dark"] a:not(.back-to-top) { color: #b6cbff; }
     [data-theme="dark"] a:focus-visible, [data-theme="dark"] button:focus-visible { outline-color: #b6cbff; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (max-width: 1100px) { .product-identity { grid-template-columns: 1fr; } }
     @media (max-width: 900px) {
       .page-layout { display: block; padding: 0 24px; }
       .section-nav { display: none; }
@@ -328,7 +333,6 @@
         <div class="section-number">8</div>
         <h2 data-en="Design mockups">Makiety</h2>
         <p data-en="I prepared these web and mobile screen mockups in Adobe XD. They show the product concept, not a production release; the figures shown are examples.">Przygotowałem te makiety ekranów webowych i mobilnych w Adobe XD. Pokazują koncepcję produktu, nie wersję produkcyjną; widoczne liczby są przykładowe.</p>
-        <p data-en="The team also created a logo and visual identity for the application.">Dla aplikacji powstały również logo i identyfikacja wizualna.</p>
         <div class="mockups">
           <figure class="mockup">
             <a href="owapp-dashboard-web.png" target="_blank" rel="noopener" aria-label="Otwórz makietę panelu webowego w nowej karcie" data-en-aria-label="Open the web dashboard mockup in a new tab"><img src="owapp-dashboard-web.png" alt="Makieta webowego dashboardu z przykładową sprzedażą, prowizją i wykresem" data-en-alt="Web dashboard mockup with sample sales, commission, and chart" loading="lazy"></a>
@@ -340,6 +344,16 @@
           </figure>
         </div>
         <p class="note" data-en="The mobile preview is cropped to exclude supplier logos.">Podgląd mobilny został przycięty, aby nie pokazywać logotypów dostawców.</p>
+        <div class="detail-card product-identity">
+          <div class="product-identity-lockup">
+            <img src="ow-logo.png" alt="" width="36" height="36">
+            <span>Odkupienie Win</span>
+          </div>
+          <div>
+            <h3 data-en="Meaning of the mark">Znaczenie znaku</h3>
+            <p data-en="The wine glass evokes wine and the work of sommeliers. The simple, legible form reflects the product's connection to hospitality.">Symbol kieliszka nawiązuje do wina i pracy sommelierów. Prosta, czytelna forma podkreśla związek produktu z gastronomią.</p>
+          </div>
+        </div>
       </section>
 
       <section id="roadmapa">
