@@ -26,10 +26,9 @@
     * { box-sizing: border-box; }
     body { margin: 0; line-height: 1.6; }
     header { background: #fff; border-bottom: 1px solid #e3e8f0; }
-    .header-inner { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, auto) minmax(130px, 1fr); align-items: center; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
+    .header-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 12px; max-width: 1024px; margin: auto; padding: 18px 24px; }
     .header-inner > a { justify-self: start; }
     .brand-mark { display: block; width: 56px; height: 56px; color: #2457d6; }
-    .author { color: #536177; font-size: 14px; font-weight: 600; text-align: center; }
     .header-controls { display: flex; justify-self: end; gap: 4px; padding: 3px; border: 1px solid #e3e8f0; border-radius: 999px; background: #f8faff; }
     .language-switch { display: flex; gap: 4px; }
     .language-switch button, .theme-toggle { display: grid; place-items: center; padding: 5px 10px; border: 0; border-radius: 999px; background: transparent; color: #536177; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
@@ -65,7 +64,7 @@
     [data-theme="dark"] .ow-logo { filter: brightness(0) saturate(100%) invert(84%) sepia(14%) saturate(1129%) hue-rotate(185deg) brightness(103%); }
     [data-theme="dark"] .brand-mark { color: #9eb9ff; }
     [data-theme="dark"] .brand-mark-cutout { stroke: #1b2536; }
-    [data-theme="dark"] .author, [data-theme="dark"] .introduction p, [data-theme="dark"] .case-study p { color: #c1ccdc; }
+    [data-theme="dark"] .introduction p, [data-theme="dark"] .case-study p { color: #c1ccdc; }
     [data-theme="dark"] .reading-time { color: #aab9cf; }
     [data-theme="dark"] .introduction-link, [data-theme="dark"] .case-study-link { color: #a9c1ff; }
     [data-theme="dark"] footer { border-color: #43536b; color: #aab9cf; }
@@ -74,8 +73,6 @@
     [data-theme="dark"] .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
     [data-theme="dark"] a:focus-visible, [data-theme="dark"] button:focus-visible { outline-color: #b6cbff; }
     @media (max-width: 700px) {
-      .header-inner { grid-template-columns: 1fr 1fr; }
-      .author { grid-column: 1 / -1; grid-row: 2; }
       main { padding: 40px 16px; }
       .introduction { flex-direction: column; gap: 24px; padding: 20px; }
       .case-study { padding: 20px; }
@@ -92,7 +89,6 @@
           <path d="M124 27c-9-10-20-14-33-14-25 0-43 20-43 46s18 46 43 46c13 0 24-4 33-14"/>
         </svg>
       </a>
-      <span class="author">Adam Cygan · Product &amp; Delivery Manager</span>
       <div class="header-controls">
         <div class="language-switch" role="group" aria-label="Język strony">
           <button type="button" data-language="pl" aria-pressed="true">PL</button>
@@ -110,8 +106,8 @@
       <div class="introduction-copy">
         <h1 id="introduction-title">Adam Cygan</h1>
         <p class="introduction-role">Product &amp; Delivery Manager</p>
-        <p data-en="With 14 years of IT experience, I lead digital product development, bringing together business goals, user needs, and technical perspectives.">Mam 14 lat doświadczenia w IT. Prowadzę rozwój produktów cyfrowych, łącząc cele biznesowe, potrzeby użytkowników i perspektywę technologiczną.</p>
-        <p data-en="I support development teams and Product Owners in setting priorities and delivering value predictably. My experience spans banking, digital media, and retail.">Wspieram zespoły developerskie i Product Ownerów w ustalaniu priorytetów oraz przewidywalnym dostarczaniu wartości. Doświadczenie zdobywałem m.in. w bankowości, mediach cyfrowych i handlu.</p>
+        <p data-en="Product and delivery leader with 14 years of IT experience leading teams and delivering digital solutions. Combining Agile leadership, CIO experience, and a practical foundation in frontend development, I bridge business goals, user needs, and technical execution across commercial and internal software projects, product implementations, and IT support.">Lider rozwoju produktów i delivery z 14-letnim doświadczeniem w IT, prowadzeniu zespołów i dostarczaniu rozwiązań cyfrowych. Łączę doświadczenie w przywództwie Agile i na stanowisku CIO z praktycznymi podstawami frontend developmentu. Dzięki temu łączę cele biznesowe, potrzeby użytkowników i realizację techniczną w komercyjnych i wewnętrznych projektach informatycznych, wdrożeniach produktów oraz wsparciu IT.</p>
+        <p data-en="I translate stakeholder needs into clear priorities, manage scope, budget, and delivery flow, and excel in Product Manager and Delivery Manager roles - driving both meaningful business/user outcomes and predictable execution.">Przekładam potrzeby interesariuszy na jasne priorytety, zarządzam zakresem, budżetem i przepływem dostarczania. Doskonale odnajduję się w rolach Product Managera i Delivery Managera, dbając zarówno o istotne rezultaty dla biznesu i użytkowników, jak i o przewidywalną realizację.</p>
         <a class="introduction-link" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="LinkedIn ↗">LinkedIn ↗</a>
       </div>
       <img src="adam-cygan.png" alt="Adam Cygan" width="104" height="104">
