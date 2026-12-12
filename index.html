@@ -38,22 +38,31 @@
     .theme-icon-sun, [data-theme="dark"] .theme-icon-moon { display: none; }
     [data-theme="dark"] .theme-icon-sun { display: block; }
     main { max-width: 1024px; margin: 0 auto; padding: 64px 24px 80px; }
-    h1 { margin: 8px 0 28px; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
+    .introduction { display: flex; align-items: flex-start; gap: 32px; max-width: 700px; margin-bottom: 48px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; }
+    .introduction-copy { flex: 1; min-width: 0; }
+    .introduction h1 { margin: 0; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
+    .introduction-role { margin: 4px 0 20px; color: #536177; font-weight: 600; }
+    .introduction p:not(.introduction-role) { margin: 0 0 16px; color: #536177; }
+    .introduction img { flex: 0 0 104px; width: 104px; height: 104px; border-radius: 50%; object-fit: cover; }
+    .introduction-link { color: #2457d6; font-size: 14px; font-weight: 700; }
+    .products-title { margin: 0 0 28px; font-size: clamp(26px, 3vw, 32px); line-height: 1.2; letter-spacing: -.03em; }
     .case-study { display: block; max-width: 700px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; }
     .case-study:hover { border-color: #2457d6; }
     .case-study-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
     .case-study-heading img { flex: 0 0 48px; width: 48px; height: 48px; }
-    .case-study h2 { margin: 0; font-size: 24px; letter-spacing: -.02em; }
+    .case-study h3 { margin: 0; font-size: 24px; letter-spacing: -.02em; }
     .case-study p { max-width: 560px; margin: 0 0 20px; color: #536177; }
     .case-study-link { color: #2457d6; font-size: 14px; font-weight: 700; }
+    footer { max-width: 1024px; margin: 0 auto; padding: 24px; border-top: 1px solid #e3e8f0; color: #647187; font-size: 13px; text-align: center; }
     a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     :root[data-theme="dark"] { color-scheme: dark; color: #e8edf7; background: #101725; }
-    [data-theme="dark"] header, [data-theme="dark"] .case-study { background: #1b2536; border-color: #35445a; }
+    [data-theme="dark"] header, [data-theme="dark"] .introduction, [data-theme="dark"] .case-study { background: #1b2536; border-color: #35445a; }
     [data-theme="dark"] .case-study:hover { border-color: #a9c1ff; }
     [data-theme="dark"] .brand-mark { color: #9eb9ff; }
     [data-theme="dark"] .brand-mark-cutout { stroke: #1b2536; }
-    [data-theme="dark"] .author, [data-theme="dark"] .case-study p { color: #c1ccdc; }
-    [data-theme="dark"] .case-study-link { color: #a9c1ff; }
+    [data-theme="dark"] .author, [data-theme="dark"] .introduction p, [data-theme="dark"] .case-study p { color: #c1ccdc; }
+    [data-theme="dark"] .introduction-link, [data-theme="dark"] .case-study-link { color: #a9c1ff; }
+    [data-theme="dark"] footer { border-color: #43536b; color: #aab9cf; }
     [data-theme="dark"] .header-controls { background: #111a29; border-color: #43536b; }
     [data-theme="dark"] .language-switch button, [data-theme="dark"] .theme-toggle { color: #d3dded; }
     [data-theme="dark"] .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
@@ -62,6 +71,7 @@
       .header-inner { grid-template-columns: 1fr 1fr; }
       .author { grid-column: 1 / -1; grid-row: 2; }
       main { padding: 40px 16px; }
+      .introduction { flex-direction: column; gap: 24px; padding: 20px; }
       .case-study { padding: 20px; }
     }
   </style>
@@ -90,16 +100,27 @@
     </div>
   </header>
   <main>
-    <h1 data-en="Selected products">Wybrane produkty</h1>
+    <section class="introduction" aria-labelledby="introduction-title">
+      <div class="introduction-copy">
+        <h1 id="introduction-title">Adam Cygan</h1>
+        <p class="introduction-role">Product &amp; Delivery Manager</p>
+        <p data-en="I have 14 years of experience in IT. I bring together the perspectives of business, users, and technology teams — from defining needs and priorities to delivering and improving products.">Mam 14 lat doświadczenia w IT. Łączę perspektywę biznesu, użytkowników i zespołów technologicznych — od określania potrzeb i priorytetów po dostarczanie oraz usprawnianie produktów.</p>
+        <p data-en="I have led projects with responsibility for scope and budget, and supported development teams, Product Owners, and business teams in parallel. My experience includes banking, digital media, and retail solutions.">Prowadziłem projekty z odpowiedzialnością za zakres i budżet, a także wspierałem równolegle zespoły developerskie, Product Ownerów i biznes. Pracowałem m.in. w bankowości, mediach cyfrowych i rozwiązaniach dla handlu.</p>
+        <a class="introduction-link" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="LinkedIn ↗">LinkedIn ↗</a>
+      </div>
+      <img src="adam-cygan.png" alt="Adam Cygan" width="104" height="104">
+    </section>
+    <h2 class="products-title" data-en="Selected products">Wybrane produkty</h2>
     <a class="case-study" href="agile-health-check.html">
       <div class="case-study-heading">
         <img src="logo-mark.svg" alt="" width="48" height="48">
-        <h2>Agile Health Check</h2>
+        <h3>Agile Health Check</h3>
       </div>
       <p data-en="A tool with a survey that helps teams and managers discuss what works well and what could be improved.">Narzędzie z ankietą, które pomaga zespołom i menedżerom rozmawiać o tym, co działa dobrze, a co można poprawić.</p>
       <span class="case-study-link" data-en="View case study →">Zobacz case study →</span>
     </a>
   </main>
+  <footer><span data-en="© 2026 Adam Cygan. All rights reserved.">© 2026 Adam Cygan. Wszelkie prawa zastrzeżone.</span></footer>
   <script>
     const languageButtons = document.querySelectorAll('[data-language]');
     const themeToggle = document.querySelector('.theme-toggle');
