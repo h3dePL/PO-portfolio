@@ -64,6 +64,10 @@
     a:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
     section { margin-top: 20px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; scroll-margin-top: 16px; }
     .section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .stakeholder-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; margin-top: 20px; }
+    .stakeholder-grid p { margin: 0; }
+    .stakeholder-grid strong { display: block; margin-bottom: 4px; color: #2457d6; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+    .stakeholder-result span { color: #172033; font-weight: 600; }
     h2 { margin: 4px 0 10px; font-size: 24px; letter-spacing: -.02em; }
     section h2 { font-size: clamp(20px, 1.8vw, 22px); }
     section p { margin: 0 0 12px; color: #536177; }
@@ -149,6 +153,8 @@
     [data-theme="dark"] .persona h3, [data-theme="dark"] .todo strong, [data-theme="dark"] .feedback blockquote, [data-theme="dark"] .backlog-title { color: #eef3fb; }
     [data-theme="dark"] .section-nav-title, [data-theme="dark"] .nav-group, [data-theme="dark"] .mobile-nav-group, [data-theme="dark"] .tools, [data-theme="dark"] .roadmap-number, [data-theme="dark"] footer { color: #aab9cf; }
     [data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number, [data-theme="dark"] .backlog-status, [data-theme="dark"] .transcript summary, [data-theme="dark"] .roadmap-step h3, [data-theme="dark"] .roadmap-step:first-child .roadmap-number, [data-theme="dark"] .section-nav a:hover { color: #a9c1ff; }
+    [data-theme="dark"] .stakeholder-grid strong { color: #a9c1ff; }
+    [data-theme="dark"] .stakeholder-result span { color: #eef3fb; }
     [data-theme="dark"] .nav-group { background: #101725; }
     [data-theme="dark"] .nav-number, [data-theme="dark"] .mobile-nav a { background: #1b2536; border-color: #52647e; color: #b6cbff; }
     [data-theme="dark"] .section-nav a:hover .nav-number, [data-theme="dark"] .section-nav a:focus-visible .nav-number, [data-theme="dark"] .mobile-nav a:hover { background: #293d5c; border-color: #a9c1ff; }
@@ -177,6 +183,7 @@
       .personas { grid-template-columns: 1fr; }
       .prototype-previews { grid-template-columns: 1fr; }
       .metrics-grid { grid-template-columns: 1fr; }
+      .stakeholder-grid { grid-template-columns: 1fr; }
       .metric-main { grid-column: auto; }
       .roadmap-list { grid-template-columns: 1fr; }
       .roadmap-step:not(:last-child)::before { top: auto; right: auto; bottom: -28px; left: 50%; width: 0; height: 23px; border-top: 0; border-left: 2px solid #9aaccb; }
@@ -340,10 +347,12 @@
     <section id="stakeholderzy">
       <div class="section-number">4</div>
       <h2 data-en="Stakeholder management and support for the initiative">Zarządzanie interesariuszami i wsparcie inicjatywy</h2>
-      <p><strong data-en="Situation:">Sytuacja:</strong> <span data-en="I wanted the survey to reach people from different teams, regardless of their employment type.">Chciałem dotrzeć z badaniem do osób z różnych zespołów, niezależnie od formy zatrudnienia.</span></p>
-      <p><strong data-en="Feedback:">Sygnał:</strong> <span data-en="A manager highlighted the value of gathering their perspectives.">Menedżer zwrócił uwagę na wartość zebrania ich perspektyw.</span></p>
-      <p><strong data-en="My action:">Moje działanie:</strong> <span data-en="I strengthened the communication about the survey and sparked interest in the initiative at a senior level.">Wzmocniłem przekaz dotyczący badania i zainteresowałem inicjatywą osoby na wyższym szczeblu.</span></p>
-      <p><strong data-en="Result:">Rezultat:</strong> <span data-en="I gained support from the organization's leadership.">Uzyskałem wsparcie kierownictwa organizacji.</span></p>
+      <div class="stakeholder-grid">
+        <p><strong data-en="Situation">Sytuacja</strong> <span data-en="I wanted the survey to reach people from different teams, regardless of their employment type.">Chciałem dotrzeć z badaniem do osób z różnych zespołów, niezależnie od formy zatrudnienia.</span></p>
+        <p><strong data-en="Feedback">Sygnał</strong> <span data-en="A manager highlighted the value of gathering their perspectives.">Menedżer zwrócił uwagę na wartość zebrania ich perspektyw.</span></p>
+        <p><strong data-en="My action">Moje działanie</strong> <span data-en="I strengthened the communication about the survey and sparked interest in the initiative at a senior level.">Wzmocniłem przekaz dotyczący badania i zainteresowałem inicjatywą osoby na wyższym szczeblu.</span></p>
+        <p class="stakeholder-result"><strong data-en="Result">Rezultat</strong> <span data-en="I gained support from the organization's leadership.">Uzyskałem wsparcie kierownictwa organizacji.</span></p>
+      </div>
     </section>
 
     <section id="backlog">
