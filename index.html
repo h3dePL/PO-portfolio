@@ -38,11 +38,11 @@
     [data-theme="dark"] .theme-icon-sun { display: block; }
     main { max-width: 1024px; margin: 0 auto; padding: 64px 24px 80px; }
     .introduction { display: flex; align-items: flex-start; gap: 32px; max-width: 700px; margin-bottom: 48px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; }
-    .introduction-copy { flex: 1; min-width: 0; }
+    .introduction-copy { position: relative; flex: 1; min-width: 0; min-height: 104px; padding-right: 136px; }
     .introduction h1 { margin: 0; font-size: clamp(30px, 4vw, 40px); line-height: 1.2; letter-spacing: -.03em; }
     .introduction-role { margin: 4px 0 20px; color: #536177; font-weight: 600; }
     .introduction p:not(.introduction-role) { margin: 0 0 16px; color: #536177; }
-    .introduction img { flex: 0 0 104px; width: 104px; height: 104px; border-radius: 50%; object-fit: cover; }
+    .introduction img { position: absolute; top: 0; right: 0; width: 104px; height: 104px; border-radius: 50%; object-fit: cover; }
     .introduction-link { color: #2457d6; font-size: 14px; font-weight: 700; }
     .products-title { margin: 0 0 28px; font-size: clamp(26px, 3vw, 32px); line-height: 1.2; letter-spacing: -.03em; }
     .case-study { display: block; max-width: 700px; padding: 28px; border: 1px solid #e3e8f0; border-radius: 12px; background: #fff; color: inherit; text-decoration: none; }
@@ -75,6 +75,8 @@
     @media (max-width: 700px) {
       main { padding: 40px 16px; }
       .introduction { flex-direction: column; gap: 24px; padding: 20px; }
+      .introduction-copy { padding-right: 0; }
+      .introduction img { position: static; display: block; margin-bottom: 24px; }
       .case-study { padding: 20px; }
     }
   </style>
@@ -106,11 +108,11 @@
       <div class="introduction-copy">
         <h1 id="introduction-title">Adam Cygan</h1>
         <p class="introduction-role">Product &amp; Delivery Manager</p>
+        <img src="adam-cygan.png" alt="Adam Cygan" width="104" height="104">
         <p data-en="Product and delivery leader with 14 years of IT experience leading teams and delivering digital solutions. Combining Agile leadership, CIO experience, and a practical foundation in frontend development, I bridge business goals, user needs, and technical execution across commercial and internal software projects, product implementations, and IT support.">Lider rozwoju produktów i delivery z 14-letnim doświadczeniem w IT, prowadzeniu zespołów i dostarczaniu rozwiązań cyfrowych. Łączę doświadczenie w przywództwie Agile i na stanowisku CIO z praktycznymi podstawami frontend developmentu. Dzięki temu łączę cele biznesowe, potrzeby użytkowników i realizację techniczną w komercyjnych i wewnętrznych projektach informatycznych, wdrożeniach produktów oraz wsparciu IT.</p>
         <p data-en="I translate stakeholder needs into clear priorities, manage scope, budget, and delivery flow, and excel in Product Manager and Delivery Manager roles - driving both meaningful business/user outcomes and predictable execution.">Przekładam potrzeby interesariuszy na jasne priorytety, zarządzam zakresem, budżetem i przepływem dostarczania. Doskonale odnajduję się w rolach Product Managera i Delivery Managera, dbając zarówno o istotne rezultaty dla biznesu i użytkowników, jak i o przewidywalną realizację.</p>
         <a class="introduction-link" href="https://www.linkedin.com/in/adam-cygan/" target="_blank" rel="noopener noreferrer" data-en="LinkedIn ↗">LinkedIn ↗</a>
       </div>
-      <img src="adam-cygan.png" alt="Adam Cygan" width="104" height="104">
     </section>
     <h2 class="products-title" data-en="Selected products">Wybrane produkty</h2>
     <a class="case-study" href="agile-health-check.html">
