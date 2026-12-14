@@ -1,0 +1,63 @@
+.phase-heading h2 { margin: 0; color: #2457d6; font-size: clamp(22px, 2.1vw, 26px); letter-spacing: -.02em; }
+.section-number { color: #2457d6; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+section h2 { margin: 4px 0 10px; font-size: clamp(20px, 1.8vw, 22px); letter-spacing: -.02em; }
+section p, section li { color: #536177; }
+section p { margin: 0 0 12px; }
+section p:last-child { margin-bottom: 0; }
+section ul { margin: 12px 0; padding-left: 20px; }
+section li + li { margin-top: 8px; }
+.audiences, .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+.detail-card { min-width: 0; padding: 16px; border: 1px solid #dfe5ef; border-radius: 8px; }
+.audiences img { display: block; width: min(100%, 150px); height: auto; margin: 0 auto 12px; border-radius: 12px; }
+.detail-card h3 { margin: 0 0 8px; font-size: 16px; line-height: 1.3; }
+.detail-card p { margin: 0; font-size: 14px; }
+.backlog-item + .backlog-item { margin-top: 0; }
+.product-decisions li + li { margin-top: 0; }
+.roadmap-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
+.roadmap-wrap:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
+.roadmap-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 14px; text-align: left; }
+.roadmap-table th, .roadmap-table td { width: 27%; padding: 14px; border-right: 1px solid #dfe5ef; border-bottom: 1px solid #dfe5ef; vertical-align: top; }
+.roadmap-table th:first-child { width: 19%; }
+.roadmap-table tr > :last-child { border-right: 0; }
+.roadmap-table tbody tr:last-child > * { border-bottom: 0; }
+.roadmap-table thead th { background: #eef3ff; color: #2457d6; }
+.roadmap-table tbody th { background: #f8faff; color: #172033; }
+.roadmap-table td { color: #536177; }
+.mockups { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 12px; margin: 18px 0 12px; }
+.mockup { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #dfe5ef; border-radius: 10px; background: #fff; }
+.mockup img { display: block; width: 100%; height: auto; }
+.mockup figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
+.note { color: #647187; font-size: 13px; }
+.product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
+[data-theme="dark"] header, [data-theme="dark"] section, [data-theme="dark"] .mockup { background: #1b2536; border-color: #35445a; }
+[data-theme="dark"] .author, [data-theme="dark"] .intro, [data-theme="dark"] section p, [data-theme="dark"] section li, [data-theme="dark"] .mockup figcaption, [data-theme="dark"] .section-nav a { color: #c1ccdc; }
+[data-theme="dark"] .section-nav-title, [data-theme="dark"] .nav-group, [data-theme="dark"] .mobile-nav-group, [data-theme="dark"] footer { color: #aab9cf; }
+[data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number { color: #a9c1ff; }
+[data-theme="dark"] .phase-heading, [data-theme="dark"] .detail-card, [data-theme="dark"] .backlog-item, [data-theme="dark"] footer { border-color: #43536b; }
+[data-theme="dark"] .ow-logo { filter: brightness(0) saturate(100%) invert(84%) sepia(14%) saturate(1129%) hue-rotate(185deg) brightness(103%); }
+[data-theme="dark"] .delivery-example-grid strong, [data-theme="dark"] .backlog-status { color: #a9c1ff; }
+[data-theme="dark"] .backlog-title { color: #eef3fb; }
+[data-theme="dark"] .backlog-item summary:focus-visible { outline-color: #b6cbff; }
+[data-theme="dark"] .roadmap-wrap, [data-theme="dark"] .roadmap-table th, [data-theme="dark"] .roadmap-table td { border-color: #43536b; }
+[data-theme="dark"] .roadmap-table thead th { background: #293d5c; color: #b6cbff; }
+[data-theme="dark"] .roadmap-table tbody th { background: #253247; color: #e8edf7; }
+[data-theme="dark"] .roadmap-table td { color: #c1ccdc; }
+[data-theme="dark"] .roadmap-wrap:focus-visible { outline-color: #b6cbff; }
+[data-theme="dark"] a:not(.back-to-top) { color: #b6cbff; }
+[data-theme="dark"] a:focus-visible, [data-theme="dark"] button:focus-visible { outline-color: #b6cbff; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (max-width: 1100px) { .product-identity { grid-template-columns: 1fr; } }
+@media (max-width: 900px) {
+  .page-layout { display: block; padding: 0 24px; }
+  .section-nav { display: none; }
+  .mobile-nav { display: flex; }
+}
+@media (max-width: 700px) {
+  .header-inner { grid-template-columns: 1fr 1fr; }
+  .author { grid-column: 1 / -1; grid-row: 2; }
+  .page-layout { padding: 0 16px; }
+  main { padding: 40px 0; }
+  section { padding: 20px; }
+  .audiences, .metrics-grid, .delivery-example-grid, .mockups { grid-template-columns: 1fr; }
+}
