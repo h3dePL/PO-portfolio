@@ -47,6 +47,12 @@ section p { margin: 0 0 12px; color: #536177; }
 .garden-visual picture { display: block; }
 .garden-vision .garden-art { display: block; width: 100%; height: auto; border-radius: 10px; }
 .garden-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.garden-toggle { position: absolute; left: 8px; bottom: -4px; display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid currentColor; border-radius: 50%; background: transparent; color: #2457d6; cursor: pointer; }
+.garden-toggle[hidden] { display: none; }
+.garden-toggle svg { width: 12px; height: 12px; }
+.garden-play-icon, .garden-toggle[data-paused="true"] .garden-pause-icon { display: none; }
+.garden-toggle[data-paused="true"] .garden-play-icon { display: block; }
+.garden-toggle:focus-visible { outline: 2px solid #2457d6; outline-offset: 2px; }
 .roadmap { margin: 16px 0; }
 .roadmap-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 0; padding: 0; list-style: none; }
 .roadmap-step { position: relative; min-width: 0; padding: 18px; border: 1px solid #dfe5ef; border-radius: 10px; background: #f8faff; }
@@ -79,6 +85,8 @@ section p { margin: 0 0 12px; color: #536177; }
 [data-theme="dark"] .roadmap-step:first-child { background: #293d5c; border-color: #88aaff; }
 [data-theme="dark"] .about-me .portrait { border-color: #a9c1ff; }
 [data-theme="dark"] a:not(.button):not(.back-to-top) { color: #b6cbff; }
+[data-theme="dark"] .garden-toggle { color: #b6cbff; }
+[data-theme="dark"] .garden-toggle:focus-visible { outline-color: #b6cbff; }
 [data-theme="dark"] a:focus-visible, [data-theme="dark"] .backlog-item summary:focus-visible, [data-theme="dark"] .language-switch button:focus-visible, [data-theme="dark"] .theme-toggle:focus-visible { outline-color: #b6cbff; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

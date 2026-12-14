@@ -17,6 +17,7 @@ try {
 const gardenVision = document.querySelector('.garden-vision');
 if (gardenVision) {
   const stage = gardenVision.querySelector('.garden-stage');
+  const toggle = gardenVision.querySelector('.garden-toggle');
   const garden = gardenVision.querySelector('.garden-art');
   const lens = gardenVision.querySelector('.garden-lens');
   const maskGlass = gardenVision.querySelector('.garden-mask-glass');
@@ -38,6 +39,7 @@ if (gardenVision) {
   let previous;
   let frame = null;
   let assetsReady = false;
+  let userPaused = false;
   let inView = !('IntersectionObserver' in window);
 
   function ease(value) {
@@ -99,7 +101,8 @@ if (gardenVision) {
   }
 
   function updatePlayback() {
-    const shouldRun = assetsReady && inView && !reducedMotion.matches && !document.hidden;
+    toggle.hidden = !assetsReady || reducedMotion.matches;
+    const shouldRun = assetsReady && inView && !reducedMotion.matches && !document.hidden && !userPaused;
     if (shouldRun && frame === null) {
       previous = undefined;
       frame = requestAnimationFrame(tick);
@@ -109,6 +112,19 @@ if (gardenVision) {
       previous = undefined;
     }
   }
+
+  toggle.addEventListener('click', () => {
+    userPaused = !userPaused;
+    toggle.dataset.paused = String(userPaused);
+    const polish = userPaused ? 'Wznów animację' : 'Wstrzymaj animację';
+    const english = userPaused ? 'Resume animation' : 'Pause animation';
+    ['aria-label', 'title'].forEach(attribute => {
+      toggle.setAttribute(`data-pl-${attribute}`, polish);
+      toggle.setAttribute(`data-en-${attribute}`, english);
+      toggle.setAttribute(attribute, document.documentElement.lang === 'en' ? english : polish);
+    });
+    updatePlayback();
+  });
 
   function waitForImage(image) {
     return new Promise((resolve, reject) => {
