@@ -52,7 +52,6 @@ section p { margin: 0 0 12px; color: #536177; }
 .roadmap-step-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
 .roadmap-number { color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
 .roadmap-step:first-child .roadmap-number { color: #2457d6; }
-.roadmap-step img { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; }
 .roadmap-step h3 { margin: 0 0 8px; color: #2457d6; font-size: 16px; }
 .roadmap-step p { margin: 0; font-size: 14px; }
 .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
