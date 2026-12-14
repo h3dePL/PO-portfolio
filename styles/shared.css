@@ -12,9 +12,12 @@ header { background: #fff; border-bottom: 1px solid #e3e8f0; }
 .theme-icon-sun, [data-theme="dark"] .theme-icon-moon { display: none; }
 [data-theme="dark"] .theme-icon-sun { display: block; }
 footer { max-width: 1024px; margin: 0 auto; padding: 24px; border-top: 1px solid #e3e8f0; color: #647187; font-size: 13px; text-align: center; }
+.privacy-link { color: #2457d6; font-weight: 600; text-decoration: none; }
+.privacy-link:hover { text-decoration: underline; }
 :root[data-theme="dark"] { color-scheme: dark; color: #e8edf7; background: #101725; }
 [data-theme="dark"] .brand-mark { color: #9eb9ff; }
 [data-theme="dark"] .brand-mark-cutout { stroke: #1b2536; }
 [data-theme="dark"] .header-controls { background: #111a29; border-color: #43536b; }
 [data-theme="dark"] .language-switch button, [data-theme="dark"] .theme-toggle { color: #d3dded; }
 [data-theme="dark"] .language-switch button[aria-pressed="true"] { background: #2457d6; color: #fff; }
+[data-theme="dark"] .privacy-link { color: #b6cbff; }

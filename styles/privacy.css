@@ -1,0 +1,6 @@
+.privacy-layout { max-width: 860px; }
+.privacy-content h2 { margin: 24px 0 6px; font-size: 17px; }
+.privacy-content h2:first-child { margin-top: 0; }
+.privacy-content p { max-width: 70ch; }
+.privacy-content a { color: #2457d6; }
+[data-theme="dark"] .privacy-content a { color: #b6cbff; }
