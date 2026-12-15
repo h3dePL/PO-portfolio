@@ -39,8 +39,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offs
   .introduction-copy { padding-right: 0; }
   .introduction img { position: static; display: block; margin-bottom: 24px; }
   .case-study { padding: 20px; }
-  .certificate-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 480px) {
-  .certificate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .certificate-grid { gap: 8px; }
 }
