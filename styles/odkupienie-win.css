@@ -23,8 +23,8 @@ section li + li { margin-top: 8px; }
 .roadmap-table thead th { background: #eef3ff; color: #2457d6; }
 .roadmap-table tbody th { background: #f8faff; color: #172033; }
 .roadmap-table td { color: #536177; }
-.mockups { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 12px; margin: 18px 0 12px; }
 .mockup { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #dfe5ef; border-radius: 10px; background: #fff; }
+.archive-mockup { margin: 16px 0; }
 .mockup img { display: block; width: 100%; height: auto; }
 .mockup figcaption { padding: 10px 12px; color: #536177; font-size: 13px; font-weight: 600; }
 .note { color: #647187; font-size: 13px; }
@@ -59,5 +59,5 @@ a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offs
   .page-layout { padding: 0 16px; }
   main { padding: 40px 0; }
   section { padding: 20px; }
-  .audiences, .metrics-grid, .delivery-example-grid, .mockups { grid-template-columns: 1fr; }
+  .audiences, .metrics-grid, .delivery-example-grid { grid-template-columns: 1fr; }
 }
