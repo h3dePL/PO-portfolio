@@ -66,7 +66,6 @@ section p.showcase-intro { max-width: 550px; margin: 18px 0 36px; color: #536177
 .showcase-palette i:nth-child(6) { background: #fff; }
 .showcase-footer { flex-wrap: wrap; padding-top: 17px; border-top: 1px solid #e3e8f0; font-size: 12px; }
 .showcase-footer strong { color: #1b4c82; font-size: 11px; letter-spacing: .07em; }
-.showcase-footer a { color: #2457d6; }
 .note { color: #647187; font-size: 13px; }
 .product-identity-lockup img { display: block; flex: 0 0 36px; width: 36px; height: 36px; }
 a:focus-visible, button:focus-visible { outline: 2px solid #2457d6; outline-offset: 3px; }
