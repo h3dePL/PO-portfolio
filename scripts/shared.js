@@ -1,23 +1,6 @@
-function initControls({ initialLanguage = document.documentElement.lang, onThemeChange, initializeTheme = false } = {}) {
+function initControls({ initialLanguage = document.documentElement.lang } = {}) {
   const languageButtons = document.querySelectorAll('[data-language]');
-  const themeToggle = document.querySelector('.theme-toggle');
   const translatableElements = document.querySelectorAll('[data-en]');
-
-  function updateThemeLabel() {
-    const isDark = document.documentElement.dataset.theme === 'dark';
-    const isEnglish = document.documentElement.lang === 'en';
-    const label = isEnglish
-      ? (isDark ? 'Switch to light theme' : 'Switch to dark theme')
-      : (isDark ? 'Włącz jasny motyw' : 'Włącz ciemny motyw');
-    themeToggle.setAttribute('aria-label', label);
-    themeToggle.setAttribute('title', label);
-  }
-
-  function setTheme(theme) {
-    document.documentElement.dataset.theme = theme;
-    if (onThemeChange) onThemeChange(theme);
-    updateThemeLabel();
-  }
 
   function setLanguage(language) {
     document.documentElement.lang = language;
@@ -34,10 +17,8 @@ function initControls({ initialLanguage = document.documentElement.lang, onTheme
     });
     document.querySelector('.language-switch').setAttribute('aria-label', language === 'en' ? 'Page language' : 'Język strony');
     languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
-    updateThemeLabel();
   }
 
-  if (initializeTheme) setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
   if (initialLanguage) setLanguage(initialLanguage);
 
   languageButtons.forEach(button => {
@@ -49,16 +30,6 @@ function initControls({ initialLanguage = document.documentElement.lang, onTheme
         console.warn('Unable to save language preference:', error);
       }
     });
-  });
-
-  themeToggle.addEventListener('click', () => {
-    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    setTheme(theme);
-    try {
-      localStorage.setItem('theme', theme);
-    } catch (error) {
-      console.warn('Unable to save theme preference:', error);
-    }
   });
 
   return { setLanguage };
