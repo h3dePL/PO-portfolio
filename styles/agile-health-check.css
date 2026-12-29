@@ -2,6 +2,9 @@
 .about-me { display: flex; align-items: center; gap: 20px; margin-top: 18px; }
 .about-me > div { flex: 1 1 250px; min-width: 0; }
 .phase-heading h2 { margin: 0; color: #2457d6; font-size: clamp(22px, 2.1vw, 26px); font-weight: 700; letter-spacing: -.02em; }
+.product-update { margin-top: 24px; padding: 20px; border: 1px solid #b8c4da; border-radius: 10px; background: #eef3ff; }
+.product-update h2 { margin: 0 0 8px; font-size: 18px; }
+.product-update p { margin: 0; color: #536177; }
 .section-nav a:hover .nav-number, .section-nav a:focus-visible .nav-number { border-color: #2457d6; background: #eef3ff; }
 .mobile-nav a:hover { background: #eef3ff; }
 .mobile-nav-group:first-child { margin-top: 0; }
@@ -56,12 +59,12 @@ section p { margin: 0 0 12px; color: #536177; }
 .roadmap { margin: 16px 0; }
 .roadmap-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 0; padding: 0; list-style: none; }
 .roadmap-step { position: relative; min-width: 0; padding: 18px; border: 1px solid #dfe5ef; border-radius: 10px; background: #f8faff; }
-.roadmap-step:first-child { border-color: #2457d6; background: #eef3ff; }
+.roadmap-step:last-child { border-color: #2457d6; background: #eef3ff; }
 .roadmap-step:not(:last-child)::before { content: ""; position: absolute; top: 50%; right: -28px; width: 23px; border-top: 2px solid #9aaccb; }
 .roadmap-step:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -28px; width: 7px; height: 7px; border-top: 2px solid #9aaccb; border-right: 2px solid #9aaccb; transform: translateY(-3px) rotate(45deg); }
 .roadmap-step-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
 .roadmap-number { color: #647187; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
-.roadmap-step:first-child .roadmap-number { color: #2457d6; }
+.roadmap-step:last-child .roadmap-number { color: #2457d6; }
 .roadmap-step h3 { margin: 0 0 8px; color: #2457d6; font-size: 16px; }
 .roadmap-step p { margin: 0; font-size: 14px; }
 .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid #dfe5ef; border-radius: 8px; }
@@ -73,16 +76,16 @@ section p { margin: 0 0 12px; color: #536177; }
 .button { display: inline-block; margin-top: 8px; padding: 9px 15px; border-radius: 7px; background: #2457d6; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
 .button:hover { background: #1d49b5; }
 [data-theme="dark"] header, [data-theme="dark"] section, [data-theme="dark"] .prototype-preview { background: #1b2536; border-color: #35445a; }
-[data-theme="dark"] .author, [data-theme="dark"] .intro, [data-theme="dark"] section p, [data-theme="dark"] .persona, [data-theme="dark"] .prototype-preview figcaption, [data-theme="dark"] .transcript, [data-theme="dark"] .ai-table tbody, [data-theme="dark"] .product-decisions li, [data-theme="dark"] .section-nav a { color: #c1ccdc; }
+[data-theme="dark"] .author, [data-theme="dark"] .intro, [data-theme="dark"] .product-update p, [data-theme="dark"] section p, [data-theme="dark"] .persona, [data-theme="dark"] .prototype-preview figcaption, [data-theme="dark"] .transcript, [data-theme="dark"] .ai-table tbody, [data-theme="dark"] .product-decisions li, [data-theme="dark"] .section-nav a { color: #c1ccdc; }
 [data-theme="dark"] .persona h3, [data-theme="dark"] .todo strong, [data-theme="dark"] .feedback blockquote, [data-theme="dark"] .backlog-title { color: #eef3fb; }
 [data-theme="dark"] .section-nav-title, [data-theme="dark"] .nav-group, [data-theme="dark"] .mobile-nav-group, [data-theme="dark"] .tools, [data-theme="dark"] .roadmap-number, [data-theme="dark"] footer { color: #aab9cf; }
-[data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number, [data-theme="dark"] .backlog-status, [data-theme="dark"] .transcript summary, [data-theme="dark"] .roadmap-step h3, [data-theme="dark"] .roadmap-step:first-child .roadmap-number, [data-theme="dark"] .section-nav a:hover { color: #a9c1ff; }
+[data-theme="dark"] .eyebrow, [data-theme="dark"] .phase-heading h2, [data-theme="dark"] .section-number, [data-theme="dark"] .backlog-status, [data-theme="dark"] .transcript summary, [data-theme="dark"] .roadmap-step h3, [data-theme="dark"] .roadmap-step:last-child .roadmap-number, [data-theme="dark"] .section-nav a:hover { color: #a9c1ff; }
 [data-theme="dark"] .delivery-example-grid strong { color: #a9c1ff; }
 [data-theme="dark"] .delivery-result span { color: #eef3fb; }
 [data-theme="dark"] .section-nav a:hover .nav-number, [data-theme="dark"] .section-nav a:focus-visible .nav-number, [data-theme="dark"] .mobile-nav a:hover { background: #293d5c; border-color: #a9c1ff; }
 [data-theme="dark"] .phase-heading, [data-theme="dark"] .persona, [data-theme="dark"] .backlog-item, [data-theme="dark"] .table-wrap, [data-theme="dark"] footer, [data-theme="dark"] .ai-table th, [data-theme="dark"] .ai-table td { border-color: #43536b; }
 [data-theme="dark"] .todo, [data-theme="dark"] .roadmap-step, [data-theme="dark"] .ai-table thead { background: #253247; border-color: #52647e; color: #e8edf7; }
-[data-theme="dark"] .roadmap-step:first-child { background: #293d5c; border-color: #88aaff; }
+[data-theme="dark"] .product-update, [data-theme="dark"] .roadmap-step:last-child { background: #293d5c; border-color: #88aaff; }
 [data-theme="dark"] .about-me .portrait { border-color: #a9c1ff; }
 [data-theme="dark"] a:not(.button):not(.back-to-top) { color: #b6cbff; }
 [data-theme="dark"] .garden-toggle { color: #b6cbff; }

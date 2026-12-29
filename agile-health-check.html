@@ -8,7 +8,7 @@
   <script src="scripts/preferences.js"></script>
   <link rel="stylesheet" href="styles/shared.css">
   <link rel="stylesheet" href="styles/case-study.css">
-  <link rel="stylesheet" href="styles/agile-health-check.css?v=garden-8">
+  <link rel="stylesheet" href="styles/agile-health-check.css?v=production-4">
 </head>
 <body>
   <header id="top">
@@ -47,6 +47,7 @@
       <li><a href="#usprawnienie"><span class="nav-number" aria-hidden="true">6</span><span data-en="Validation and improvement in practice">Walidacja i usprawnienie w praktyce</span></a></li>
       <li><a href="#backlog"><span class="nav-number" aria-hidden="true">7</span><span data-en="Backlog and priorities">Backlog i priorytety</span></a></li>
       <li><a href="#prototyp"><span class="nav-number" aria-hidden="true">8</span><span data-en="Prototype">Prototyp</span></a></li>
+      <li><a href="https://www.agilehealthcheck.pl/ankiety.html" target="_blank" rel="noopener noreferrer"><span class="nav-number" aria-hidden="true">↗</span><span data-en="See the demo">Zobacz demo</span></a></li>
       <li><a href="#roadmapa"><span class="nav-number" aria-hidden="true">9</span>Roadmap</a></li>
       <li><a href="#decyzje"><span class="nav-number" aria-hidden="true">10</span><span data-en="My product decisions">Moje decyzje produktowe</span></a></li>
       <li class="nav-group" data-en="Additional materials">Materiały dodatkowe</li>
@@ -58,8 +59,7 @@
     <a class="back-to-projects" href="index.html" data-en="← All case studies">← Wszystkie case studies</a>
     <div class="eyebrow">Case study · Product &amp; Delivery</div>
     <h1 data-en="How I lead a product: Agile Health Check">Jak prowadzę produkt: Agile Health Check</h1>
-    <p class="intro" data-en="This case study explains the problem Agile Health Check addresses, the product decisions I made, and how I used AI tools to develop it.">Opisuję, jaki problem rozwiązuje ankieta Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jej rozwoju.</p>
-
+    <p class="intro" data-en="This case study explains the problem Agile Health Check addresses, the product decisions I made, and how I used AI tools to develop it.">Opisuję, jaki problem rozwiązuje Agile Health Check, jakie decyzje produktowe podjąłem i jak wykorzystałem narzędzia AI w jego rozwoju.</p>
     <nav class="mobile-nav" aria-label="Sekcje strony" data-en-aria-label="Case study sections">
       <span class="mobile-nav-group" data-en="Discovery">Discovery</span>
       <a href="#odbiorcy" data-en="Problem and audience">Problem i odbiorcy</a>
@@ -71,6 +71,7 @@
       <a href="#usprawnienie" data-en="Validation and improvement in practice">Walidacja i usprawnienie w praktyce</a>
       <a href="#backlog" data-en="Backlog and priorities">Backlog i priorytety</a>
       <a href="#prototyp" data-en="Prototype">Prototyp</a>
+      <a href="https://www.agilehealthcheck.pl/ankiety.html" target="_blank" rel="noopener noreferrer" data-en="See the demo ↗">Zobacz demo ↗</a>
       <a href="#roadmapa">Roadmap</a>
       <a href="#decyzje" data-en="My product decisions">Moje decyzje produktowe</a>
       <span class="mobile-nav-group" data-en="Additional materials">Materiały dodatkowe</span>
@@ -114,7 +115,8 @@
       <p data-en="Organizations where teams' perspectives are heard and conversations about ways of working lead to informed improvements.">Organizacje, w których perspektywy zespołów są słyszane, a rozmowa o sposobie pracy prowadzi do świadomych usprawnień.</p>
       <p><strong data-en="Product Goal:">Cel produktu:</strong> <span data-en="Enable an organization to gather perspectives from multiple teams in one survey and use the results to start conversations about improvements, both within teams and between teams and managers.">Umożliwić organizacji zebranie perspektyw wielu zespołów w jednym badaniu i wykorzystanie wyników do rozpoczęcia rozmowy o usprawnieniach - zarówno w zespołach, jak i między zespołami a menedżerami.</span></p>
       <p data-en="Results reflect participants' perspectives, not a ranking or a direct measure of business value.">Wyniki pokazują perspektywy uczestników, nie są rankingiem ani bezpośrednim pomiarem wartości biznesowej.</p>
-      <p data-en="This is a goal for the future product. The current prototype does not collect real responses and its summary uses fictional data.">To cel przyszłego produktu. Obecny prototyp nie zbiera prawdziwych odpowiedzi, a jego podsumowanie wykorzystuje fikcyjne dane.</p>
+      <p data-en="The public prototype was an early step towards this goal. It does not collect real responses, and its summary uses fictional data.">Publiczny prototyp był wczesnym krokiem w stronę tego celu. Nie zbiera prawdziwych odpowiedzi, a jego podsumowanie wykorzystuje fikcyjne dane.</p>
+      <p class="tools" data-en="The video presents an earlier stage of the product, when the prototype was the current version.">Film przedstawia wcześniejszy etap rozwoju produktu, gdy aktualną wersją był prototyp.</p>
       <video class="product-video" controls preload="metadata" poster="video-poster.jpg" aria-label="Agile Health Check - wprowadzenie do wizji produktu" data-en-aria-label="Agile Health Check - introduction to the product vision (in Polish)">
         <source src="Agile Health Check — wprowadzenie_720p_caption.mp4" type="video/mp4">
         <span data-en="Your browser does not support video playback.">Twoja przeglądarka nie obsługuje odtwarzania filmu.</span> <a href="Agile Health Check — wprowadzenie_720p_caption.mp4" data-en="Download the video">Pobierz film</a>.
@@ -204,7 +206,7 @@
           <p data-en="The number of teams that answered yes to both questions, divided by the total number of teams in the pilot. I will report non-responses separately rather than counting them as no, since the actual percentage may be higher. The success threshold is still to be determined.">Liczba zespołów, które odpowiedziały „tak” na oba pytania, podzielona przez liczbę wszystkich zespołów uczestniczących w pilotażu. Brak odpowiedzi pokażę osobno, nie jako „nie”, ponieważ rzeczywisty odsetek może być wyższy. Próg sukcesu pozostaje do ustalenia.</p>
         </div>
       </div>
-      <p data-en="This is a proposal to test in a subsequent pilot, not a result from the current prototype. The metric shows that a discussion and decision took place, but it does not by itself prove that collaboration improved.">To propozycja do sprawdzenia w kolejnym pilotażu, nie wynik obecnego prototypu. Wskaźnik pokazuje podjęcie rozmowy i decyzji, ale sam w sobie nie dowodzi poprawy współpracy.</p>
+      <p data-en="This is a proposed metric to test in a pilot, not a result from the prototype. The metric shows that a discussion and decision took place, but it does not by itself prove that collaboration improved.">To propozycja wskaźnika do sprawdzenia w pilotażu, nie wynik prototypu. Wskaźnik pokazuje podjęcie rozmowy i decyzji, ale sam w sobie nie dowodzi poprawy współpracy.</p>
       <h3 data-en="Proposed supporting metrics">Proponowane wskaźniki uzupełniające</h3>
       <div class="metrics-grid">
         <div class="persona">
@@ -239,7 +241,7 @@
     <section id="usprawnienie">
       <div class="section-number">6</div>
       <h2 data-en="Validation and improvement in practice">Walidacja i usprawnienie w praktyce</h2>
-      <p data-en="An example from my earlier work with one team, separate from the current public Lean prototype.">Przykład z mojej wcześniejszej pracy z jednym zespołem, odrębny od obecnego publicznego prototypu Lean.</p>
+      <p data-en="An example from my earlier work with one team, separate from the public Lean prototype.">Przykład z mojej wcześniejszej pracy z jednym zespołem, odrębny od publicznego prototypu Lean.</p>
       <div class="delivery-example-grid">
         <p><strong data-en="Problem">Problem</strong> <span data-en="One team held retrospectives irregularly and did not improve its process continuously.">Jeden zespół nieregularnie prowadził retrospektywy i nie usprawniał procesu w sposób ciągły.</span></p>
         <p><strong data-en="Signal">Sygnał</strong> <span data-en="Results from Agile Health Check, which I created, helped the team reflect on its ways of working.">Wyniki stworzonego przeze mnie Agile Health Check pomogły zespołowi przyjrzeć się sposobowi pracy.</span></p>
@@ -251,7 +253,7 @@
     <section id="backlog">
       <div class="section-number">7</div>
       <h2 data-en="Backlog and priorities">Backlog i priorytety</h2>
-      <p data-en="What I built first, what I deferred, and why.">Co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego.</p>
+      <p data-en="The backlog at the prototype stage: what I built first, what I deferred, and why. The statuses below describe that stage, not the current backlog.">Backlog na etapie prototypu: co zbudowałem w pierwszej kolejności, co odłożyłem i dlaczego. Poniższe statusy dotyczą tamtego etapu, a nie obecnego backlogu.</p>
       <ol class="backlog-list">
         <li class="backlog-item">
           <details open>
@@ -273,8 +275,8 @@
         </li>
         <li class="backlog-item">
           <details>
-            <summary><span class="backlog-heading"><span class="backlog-status">4 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg> <span data-en="Out of scope">Poza zakresem</span></span><strong class="backlog-title" data-en="Features outside the current prototype">Funkcjonalności poza obecnym prototypem</strong></span></summary>
-            <p data-en="Collecting and storing real responses, organization-wide results, and available Scrum and Kanban survey variants. The current summary uses fictional data.">Zbieranie i zapisywanie prawdziwych odpowiedzi, wyniki na poziomie organizacji oraz dostępne ankiety w wariantach Scrum i Kanban. Obecne podsumowanie wykorzystuje dane fikcyjne.</p>
+            <summary><span class="backlog-heading"><span class="backlog-status">4 · <svg class="status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg> <span data-en="Out of scope">Poza zakresem</span></span><strong class="backlog-title" data-en="Features outside the prototype">Funkcjonalności poza prototypem</strong></span></summary>
+            <p data-en="Collecting and storing real responses, organization-wide results, and Scrum and Kanban survey variants were outside the prototype. Its summary uses fictional data.">Zbieranie i zapisywanie prawdziwych odpowiedzi, wyniki na poziomie organizacji oraz ankiety w wariantach Scrum i Kanban pozostawały poza zakresem prototypu. Jego podsumowanie wykorzystuje dane fikcyjne.</p>
           </details>
         </li>
       </ol>
@@ -283,7 +285,7 @@
     <section id="prototyp">
       <div class="section-number">8</div>
       <h2 data-en="Prototype">Prototyp</h2>
-      <p data-en="A working Lean survey prototype with a sample summary. The summary uses fictional data.">Działający prototyp ankiety Lean z przykładowym podsumowaniem. Dane w podsumowaniu są fikcyjne.</p>
+      <p data-en="At an earlier stage, I created a Lean survey prototype with a sample summary. The demo remains available: it does not collect real responses, and its summary uses fictional data.">Na wcześniejszym etapie stworzyłem prototyp ankiety Lean z przykładowym podsumowaniem. Demo nadal jest dostępne: nie zbiera prawdziwych odpowiedzi, a dane w podsumowaniu są fikcyjne.</p>
       <p data-en="For a survey in a specific organization, I would consult people responsible for Agile practices to account for the teams' context and the company's ways of working.">W przypadku badania dla konkretnej organizacji skonsultowałbym pytania z osobami odpowiedzialnymi za zwinność, aby uwzględnić kontekst zespołów i sposób pracy firmy.</p>
       <div class="prototype-previews">
         <figure class="prototype-preview">
@@ -295,7 +297,7 @@
           <figcaption data-en="Sample summary · fictional data">Przykładowe podsumowanie · fikcyjne dane</figcaption>
         </figure>
       </div>
-      <a class="button" href="https://www.agilehealthcheck.pl" target="_blank" rel="noopener" data-en="Open the prototype">Otwórz prototyp</a>
+      <a class="button" href="https://www.agilehealthcheck.pl/ankiety.html" target="_blank" rel="noopener noreferrer" data-en="Open the demo">Otwórz demo</a>
       <div class="persona feedback">
         <h3 data-en="Feedback on the prototype">Opinie o prototypie</h3>
         <blockquote data-en="“Collecting data about employees and processes”">„Zbieranie danych dotyczacych personelu oraz procesu”</blockquote>
@@ -309,27 +311,27 @@
     <section id="roadmapa">
       <div class="section-number">9</div>
       <h2>Roadmap</h2>
-      <p data-en="Direction of development: from a prototype to a tool that collects real responses.">Kierunek rozwoju: od prototypu do narzędzia, które zbiera prawdziwe odpowiedzi.</p>
+      <p data-en="The product journey so far: from a prototype and feedback to a production launch.">Dotychczasowa droga produktu: od prototypu i zebranych opinii do uruchomienia wersji produkcyjnej.</p>
       <div class="roadmap">
         <ol class="roadmap-list">
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">01</span></div>
-            <h3 data-en="Now">Teraz</h3>
-            <p data-en="Use the feedback gathered to choose the next priorities.">Wykorzystać zebrane opinie do wyboru kolejnych priorytetów.</p>
+            <h3 data-en="Prototype">Prototyp</h3>
+            <p data-en="A Lean survey demo with a fictional summary presented the product concept.">Demo ankiety Lean z fikcyjnym podsumowaniem przedstawiło koncepcję produktu.</p>
           </li>
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">02</span></div>
-            <h3 data-en="Next">Następnie</h3>
-            <p data-en="Based on the findings, prepare a subsequent pilot with real responses while taking participant privacy into account.">Na podstawie wniosków przygotować kolejny pilotaż z prawdziwymi odpowiedziami, uwzględniając prywatność uczestników.</p>
+            <h3 data-en="Feedback">Opinie</h3>
+            <p data-en="I gathered feedback on the prototype from potential users.">Zebrałem opinie potencjalnych użytkowników o prototypie.</p>
           </li>
           <li class="roadmap-step">
             <div class="roadmap-step-header"><span class="roadmap-number">03</span></div>
-            <h3 data-en="Later">Później</h3>
-            <p data-en="Consider developing organization-wide results and Scrum and Kanban survey variants.">Rozważyć rozwój wyników dla organizacji oraz wariantów Scrum i Kanban.</p>
+            <h3 data-en="Production launch">Wersja produkcyjna</h3>
+            <p data-en="The application is available at agilehealthcheck.app.">Aplikacja jest dostępna pod adresem agilehealthcheck.app.</p>
           </li>
         </ol>
       </div>
-      <p data-en="The order of future work may change after speaking with users.">Kolejność dalszych prac może się zmienić po rozmowach z użytkownikami.</p>
+      <p data-en="Further development priorities may change as I learn more from users.">Priorytety dalszego rozwoju mogą się zmieniać wraz z poznawaniem potrzeb użytkowników.</p>
     </section>
 
     <section id="decyzje">
@@ -338,8 +340,8 @@
       <div class="product-decisions">
         <ul>
           <li><img src="decyzja-kierunek.jpg" alt="" width="256" height="256"><span><strong data-en="Product direction:">Kierunek produktu:</strong> <span data-en="I considered the needs of teams and managers, as well as the value of cross-team conversations.">uwzględniłem potrzeby zespołów i menedżerów oraz rozmowę ponad zespołami.</span></span></li>
-          <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong data-en="Public prototype scope:">Zakres publicznego prototypu:</strong> <span data-en="I chose the Lean variant, which had not been used in production. For now, I am not publishing the questions from the other variants. The prototype does not collect real responses, and the summary uses fictional data.">wybrałem wariant Lean, który nie był wdrażany produkcyjnie. Pozostałych pytań na razie nie publikuję. Prototyp nie zbiera prawdziwych odpowiedzi, a podsumowanie wykorzystuje fikcyjne dane.</span></span></li>
-          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Next step:">Następny krok:</strong> <span data-en="I will use the feedback gathered to choose the next product priorities.">na podstawie zebranych opinii wybiorę kolejne priorytety rozwoju produktu.</span></span></li>
+          <li><img src="decyzja-prototyp.jpg" alt="" width="256" height="256"><span><strong data-en="Public prototype scope:">Zakres publicznego prototypu:</strong> <span data-en="I chose the Lean variant, which had not been used in production, and kept the other variants out of the prototype. The demo does not collect real responses, and its summary uses fictional data.">wybrałem wariant Lean, który nie był wcześniej wdrażany produkcyjnie, a pozostałe warianty pozostawiłem poza prototypem. Demo nie zbiera prawdziwych odpowiedzi, a podsumowanie wykorzystuje fikcyjne dane.</span></span></li>
+          <li><img src="decyzja-rozmowy.jpg" alt="" width="256" height="256"><span><strong data-en="Production launch:">Uruchomienie produkcyjne:</strong> <span data-en="The application is available separately from the prototype demo.">aplikacja jest dostępna niezależnie od demonstracyjnego prototypu.</span></span></li>
         </ul>
       </div>
     </section>
@@ -370,13 +372,19 @@
     <section id="audio">
       <div class="section-number">12</div>
       <h2>Podcast / audio</h2>
-      <p data-en="A short audio summary of the product. The recording is in Polish.">Krótkie podsumowanie produktu w formie audio.</p>
+      <p data-en="A short audio summary from an earlier stage of the product, when the prototype was the current version. The recording is in Polish.">Krótkie podsumowanie z wcześniejszego etapu rozwoju produktu, gdy aktualną wersją był prototyp.</p>
       <audio class="podcast-audio" controls preload="metadata" aria-label="Podcast o Agile Health Check" data-en-aria-label="Agile Health Check podcast (in Polish)">
         <source src="Prototyp_Agile_Health_Check_bez_kodu.m4a" type="audio/mp4">
         <span data-en="Your browser does not support audio playback.">Twoja przeglądarka nie obsługuje odtwarzania audio.</span> <a href="Prototyp_Agile_Health_Check_bez_kodu.m4a" data-en="Download the podcast">Pobierz podcast</a>.
       </audio>
       <p class="tools" data-en="Podcast generated with NotebookLM based on product materials.">Podcast wygenerowany przy użyciu NotebookLM na podstawie materiałów o produkcie.</p>
     </section>
+
+    <aside class="product-update" aria-labelledby="product-update-title">
+      <h2 id="product-update-title" data-en="Explore Agile Health Check">Poznaj Agile Health Check</h2>
+      <p data-en="Agile Health Check is available as a production application.">Agile Health Check jest dostępny jako aplikacja produkcyjna.</p>
+      <a class="button" href="https://agilehealthcheck.app" target="_blank" rel="noopener noreferrer" data-en="Open the application">Otwórz aplikację</a>
+    </aside>
 
     <aside class="persona about-me" aria-labelledby="about-me-title">
       <img class="portrait" src="adam-cygan.png" alt="Adam Cygan" width="104" height="104">
