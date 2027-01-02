@@ -8,7 +8,7 @@ function initControls({ initialLanguage = document.documentElement.lang } = {}) 
       if (!element.hasAttribute('data-pl')) element.dataset.pl = element.textContent;
       element.textContent = language === 'en' ? element.dataset.en : element.dataset.pl;
     });
-    ['aria-label', 'title', 'alt'].forEach(attribute => {
+    ['aria-label', 'title', 'alt', 'href'].forEach(attribute => {
       document.querySelectorAll(`[data-en-${attribute}]`).forEach(element => {
         const polishAttribute = `data-pl-${attribute}`;
         if (!element.hasAttribute(polishAttribute)) element.setAttribute(polishAttribute, element.getAttribute(attribute));
